@@ -1,0 +1,91 @@
+{
+    "resultats": [
+        {
+            "id": "2577228",
+            "intitule": "Business Analyst - Aéroline - Aix-en-Provence (H/F)",
+            "description": "Intégré(e) dans une équipe projet pluridisciplinaire de 5 à 10 personnes, sous la responsabilité d'un chef de projet, vous évoluerez dans un environnement international riche et complexe sur les plans techniques et fonctionnels en lien avec les enjeux industriels de nos clients.&#xa0;Votre rôle et vos missions :Dans le cadre de l'un des projets de l'agence Aéroline, en tant que Business Analyst, vous serez amené(ep>Assurer des activités de recueil des besoins, de spécifications en conduisant ou coanimant des ateliers utilisateurs et accompagner et former les acteurs de la maîtrise d'ouvrage.Participer à l'analyse ou à la réalisation des dossiers d'exigences, des spécifications fonctionnelles au sein d'une équipe projet et collaborer étroitement avec le chef de projet, l'architecte et l'équipe de réalisation.Superviser l'élaboration des dossiers de tests métiers et coordonner les démarches de vérification puis de validation.Contribuer au développement des compétences en transférant votre savoir-faire et en assurant la montée en compétence des ressources plus junior.Le poste est à pourvoir immédiatement sur Aix en Provence.",
+            "dateCreation": "2025-09-18T16:35:56.000Z",
+            "dateActualisation": "2025-09-21T03:40:08.000Z",
+            "lieuTravail": {
+                "libelle": "13 - Aix-en-Provence",
+                "latitude": 43.534848,
+                "longitude": 5.461078,
+                "codePostal": "13080",
+                "commune": "13001"
+            },
+            "romeCode": "M1809",
+            "romeLibelle": "Météorologue",
+            "appellationlibelle": "Météorologiste aéronautique",
+            "entreprise": {
+                "description": "Sopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans pr&egrave;s de 30 pays, est reconnu pour ses activit&eacute;s de conseil, de services et solutions num&eacute;riques. Il aide ses clients &agrave; mener leur transformation digitale et &agrave; obtenir des b&eacute;n&eacute;fices concrets et durables.\nLe Groupe apporte une r&eacute;ponse globale aux enjeux de comp&eacute;titivit&eacute; des grandes entreprises et organisations, en combinant une connaissanc...",
+                "entrepriseAdaptee": false
+            },
+            "typeContrat": "CDI",
+            "typeContratLibelle": "CDI",
+            "natureContrat": "Contrat travail",
+            "experienceExige": "D",
+            "experienceLibelle": "Débutant accepté",
+            "salaire": {},
+            "dureeTravailLibelle": "00H/semaine",
+            "alternance": false,
+            "nombrePostes": 1,
+            "accessibleTH": false,
+            "origineOffre": {
+                "origine": "2",
+                "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/2577228",
+                "partenaires": [
+                    {
+                        "nom": "DIRECTEMPLOI",
+                        "url": "https://www.directemploi.com/candidatOffre/51789857?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
+                        "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
+                    }
+                ]
+            },
+            "contexteTravail": {
+                "horaires": [
+                    "00H/semaine"
+                ]
+            },
+            "entrepriseAdaptee": false,
+            "employeurHandiEngage": false
+        }
+    ],
+    "filtresPossibles": [
+        {
+            "filtre": "typeContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "CDI",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "experience",
+            "agregation": [
+                {
+                    "valeurPossible": "4",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "qualification",
+            "agregation": [
+                {
+                    "valeurPossible": "X",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "natureContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "E1",
+                    "nbResultats": 1
+                }
+            ]
+        }
+    ]
+}

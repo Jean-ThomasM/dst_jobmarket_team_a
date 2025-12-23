@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Graphiques Catégories - JobForGeek</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f2f2f2;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        #category-charts {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .chart-card {
+            background: white;
+            border-radius: 8px;
+            padding: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            height: 240px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .chart-card h3 {
+            font-size: 16px;
+            margin: 0 0 10px;
+        }
+
+        canvas {
+            flex: 1;
+        }
+
+        #error {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Test Graphiques par Catégorie</h1>
+<p>Code INSEE détecté : <span id="insee-label"></span></p>
+<div id="error"></div>
+
+<div id="category-charts"></div>
+
+<script>
+    // =======================
+    // Fonction utilitaire : lire les paramètres d’URL
+    // =======================
+    function getQueryParam(key) {
+        const params = new URLSearchParams(window.location.search);
+        return params.get(key);
+    }
+
+    // =======================
+    // Fonction principale : récupère les données + affiche les graphiques
+    // =======================
+    async function loadCategoryCharts(codeInsee) {
+        document.getElementById("insee-label").textContent = codeInsee;
+
+        const container = document.getElementById("category-charts");
+        container.innerHTML = "";
+
+        if (!codeInsee) {
+            document.getElementById("error").textContent = "Aucun paramètre ?insee fourni.";
+            return;
+        }
+
+        try {
+            const response = await fetch(`/api/city_scores_categories/${codeInsee}`);
+            if (!response.ok) {
+                throw new Error("Erreur HTTP " + response.status);
+            }
+
+            const payload = await response.json();
+            const categories = payload.data || [];
+
+            if (!categories.length) {
+                container.innerHTML = "<p>Aucune donnée trouvée.</p>";
+                return;
+            }
+
+            categories.forEach(cat => {
+                const card = document.createElement("div");
+                card.className = "chart-card";
+
+                const title = document.createElement("h3");
+                title.textContent = cat.category_label;
+                card.appendChild(title);
+
+                const canvas = document.createElement("canvas");
+                card.appendChild(canvas);
+
+                container.appendChild(card);
+
+                const years = cat.data.map(d => d.year);
+                const scores = cat.data.map(d => d.score);
+
+                new Chart(canvas.getContext("2d"), {
+                    type: "line",
+                    data: {
+                        labels: years,
+                        datasets: [{
+                            label: "Note globale",
+                            data: scores,
+                            borderWidth: 2,
+                            tension: 0.3,
+                            pointRadius: 3
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false } },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                title: { display: true, text: "Note" }
+                            },
+                            x: {
+                                title: { display: true, text: "Année" }
+                            }
+                        }
+                    }
+                });
+            });
+
+        } catch (e) {
+            document.getElementById("error").textContent = "Erreur : " + e.message;
+            console.error(e);
+        }
+    }
+
+    // =======================
+    // Lancement automatique
+    // =======================
+    const insee = getQueryParam("insee");
+    loadCategoryCharts(insee);
+</script>
+
+</body>
+</html>

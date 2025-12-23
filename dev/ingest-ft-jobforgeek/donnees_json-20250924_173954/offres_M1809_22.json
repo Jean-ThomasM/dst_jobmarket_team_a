@@ -1,0 +1,95 @@
+{
+    "resultats": [
+        {
+            "id": "2541966",
+            "intitule": "Prévisionniste F/H - Daunat (H/F)",
+            "description": "Rattaché(e) au service Flux au sein de l'équipe Supply Chain, vous êtes en charge d'élaborer la demande clients en participant à l'animation du processus défini (cycle PIC) et en s'appuyant sur les outils disponibles (FURTURMASTER, EXCEL).\n  \n Dans ce cadre, vos missions sont les suivantes :\n \n1. Elaborer les prévisions de vente\n \n- Horizon court terme S+1 à S+4 : à la maille jour article / client, site de production, site d'expédition, \n- Horizon moyen terme S+5 à S+8 : cas de simulation de férié, \n- Long terme S+9 à M+24 : à la maille semaine article / client / site de production, \n- Maintenir et améliorer les process définis dans le cadre de la mise en place de Futurmaster (quotidiens, hebdo et mensuels), \n- Assurer la fiabilité de prévision (87%) et la pertinence des modèles statistiques, \n- Maintenir la fiabilité et la qualité des données alimentant Futurmaster (attributs produits, clients.). \n 2. Animation / communication transversale\n Communication régulière auprès de la responsable planification groupe, des écarts significatifs pouvant impacter la politique de stocks et partage des actions correctives. Bilan hebdomadaire des ventes versus prévisions à destination des usines, du commerce, du marketing, de la finance, Dans le cadre de la revue de la demande, animer les interlocuteurs de la direction Marketing et Commerciale sur la qualité, la fiabilité et le respect du timing des données entrantes (plan inno, plan promo, tendance marché et politique commerciale), Vous êtes garant de l'élaboration et de la réalisation des revues de la demande (qui alimentent la revue capacitaire et le cycle PIC) et apportez des recommandations d'évolution du business sur les gammes de son portefeuille, \n 3. Analyse des ventes et reporting\n Analyser, de façon hebdomadaire, des écarts de prévision à la famille marketing avec un focus innos (2 mois de lancement) et STARS, Partager la fiabilité de prévision, et les analyses et les décisions selon l'impact, \n  \n Des déplacements ponctuels au siège à Rennes sont à prévoir.\n De formation supérieure (Bac +4/5), vous bénéficiez d'une première expérience réussie (2-3 ans minimum) de la fonction prévision ou planification/approvisionnement.\n  \n Vous êtes reconnu(e) pour votre rigueur, fiabilité, votre sens de l'organisation et curiosité d'esprit. Vous disposez également de bonnes capacités d'adaptation et de communication écrite et orale, ainsi que d'une capacité à challenger les autres services.\n Vous êtes à l'aise avec les chiffres.\n  \n Idéalement, vous avez une sensibilité pour l'exploitation de la donnée métier, des connaissances mathématiques et une appétence pour les data.",
+            "dateCreation": "2025-09-18T03:53:19.000Z",
+            "dateActualisation": "2025-09-18T03:53:19.000Z",
+            "lieuTravail": {
+                "libelle": "22 - Saint-Agathon",
+                "latitude": 48.559687,
+                "longitude": -3.105295,
+                "codePostal": "22200",
+                "commune": "22272"
+            },
+            "romeCode": "M1809",
+            "romeLibelle": "Météorologue",
+            "appellationlibelle": "Météorologiste prévisionniste",
+            "entreprise": {
+                "nom": "Daunat",
+                "description": "Depuis 1976, Daunat régale le quotidien avec des recettes savoureuses et gourmandes. Une histoire qui se construit chaque jour avec nos 1600 collaborateurs, véritables acteurs de nos valeurs de curiosité, engagement, exigence et simplicité.\n \nSi vous avez envie de progresser en étant acteur de votre parcours, si le plaisir d'être ensemble vous anime et si vous aspirez à faire toujours mieux dans un environnement stimulant, votre place est parmi nous.Ici tout commence en équ...",
+                "entrepriseAdaptee": false
+            },
+            "typeContrat": "CDD",
+            "typeContratLibelle": "CDD - 11 Mois",
+            "natureContrat": "Contrat travail",
+            "experienceExige": "E",
+            "experienceLibelle": "2 An(s)",
+            "salaire": {},
+            "dureeTravailLibelle": "00H/semaine",
+            "alternance": false,
+            "nombrePostes": 1,
+            "accessibleTH": false,
+            "codeNAF": "46.38B",
+            "secteurActivite": "46",
+            "secteurActiviteLibelle": "Commerce de gros (commerce interentreprises) alimentaire spécialisé divers",
+            "origineOffre": {
+                "origine": "2",
+                "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/2541966",
+                "partenaires": [
+                    {
+                        "nom": "WE_RECRUIT",
+                        "url": "https://recrutements.daunat.com/fr/offres/previsionniste-2b8a37?utm_source=francetravail&utm_medium=job-board",
+                        "logo": "https://www.francetravail.fr/logos/img/partenaires/we_recruit80.png"
+                    }
+                ]
+            },
+            "contexteTravail": {
+                "horaires": [
+                    "00H/semaine"
+                ]
+            },
+            "entrepriseAdaptee": false,
+            "employeurHandiEngage": false
+        }
+    ],
+    "filtresPossibles": [
+        {
+            "filtre": "typeContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "CDD",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "experience",
+            "agregation": [
+                {
+                    "valeurPossible": "2",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "qualification",
+            "agregation": [
+                {
+                    "valeurPossible": "X",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "natureContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "E1",
+                    "nbResultats": 1
+                }
+            ]
+        }
+    ]
+}

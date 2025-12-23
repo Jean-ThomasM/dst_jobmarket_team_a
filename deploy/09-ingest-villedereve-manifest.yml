@@ -1,0 +1,52 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: statefulset-ingest-villedereve
+  namespace: namespace-jobforgeek
+spec:
+  serviceName: service-ingest-villedereve
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ingest-villedereve
+  template:
+    metadata:
+      labels:
+        app: ingest-villedereve
+    spec:
+      containers:
+        - name: ingest-villedereve
+          image: tux212/ingest-villedereve-jobforgeek:1.0.10
+          imagePullPolicy: Always
+          workingDir: /app
+          env:
+            - name: MINIO_ENDPOINT
+              value: service-minio:9000
+            - name: MINIO_ROOT_USER
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_USER
+            - name: MINIO_ROOT_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_PASSWORD
+            - name: MINIO_USE_TLS
+              value: "false"
+          ports:
+            - containerPort: 8000  # port exposé par le pod
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-ingest-villedereve
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: ingest-villedereve
+  ports:
+    - protocol: TCP
+      port: 8000       # port que l'API interne utilisera
+      targetPort: 8000 # port du conteneur ingest
+  type: ClusterIP      # accessible uniquement dans le cluster

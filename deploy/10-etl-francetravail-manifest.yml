@@ -1,0 +1,81 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: statefulset-etl-francetravail
+  namespace: namespace-jobforgeek
+spec:
+  serviceName: service-etl-francetravail
+  replicas: 1
+  selector:
+    matchLabels:
+      app: etl-francetravail
+  template:
+    metadata:
+      labels:
+        app: etl-francetravail
+    spec:
+      containers:
+        - name: etl-francetravail
+          image: tux212/etl-francetravail-jobforgeek:1.0.0k
+          imagePullPolicy: Always
+          workingDir: /app
+          env:
+            # Postgres (DDL requis: utiliser l'utilisateur postgres par défaut)
+            - name: PG_HOST
+              value: service-postgres
+            - name: PG_PORT
+              value: "5432"
+            - name: PG_DB
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-postgres
+                  key: POSTGRES_DB
+            - name: PG_USER
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-postgres
+                  key: POSTGRES_USER
+            - name: PG_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-postgres
+                  key: POSTGRES_PASSWORD
+
+            - name: MINIO_ENDPOINT
+              value: service-minio:9000
+            - name: MINIO_ACCESS_KEY
+              value: etl_user
+            - name: MINIO_SECRET_KEY
+              value: mot_de_passe_etl
+            - name: MINIO_ROOT_USER
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_USER
+            - name: MINIO_ROOT_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_PASSWORD
+            - name: MINIO_BUCKET_RAW
+              value: raw-francetravail
+            - name: MINIO_BUCKET_DONE
+              value: done-francetravail
+            - name: MINIO_USE_TLS
+              value: "false"
+          ports:
+            - containerPort: 8000  # port exposé par le pod
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-etl-francetravail
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: etl-francetravail
+  ports:
+    - protocol: TCP
+      port: 8000       # port que l'API interne utilisera
+      targetPort: 8000 # port du conteneur etl
+  type: ClusterIP      # accessible uniquement dans le cluster

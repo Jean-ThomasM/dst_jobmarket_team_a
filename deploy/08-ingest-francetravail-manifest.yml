@@ -1,0 +1,78 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: statefulset-ingest-francetravail
+  namespace: namespace-jobforgeek
+spec:
+  serviceName: service-ingest-francetravail
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ingest-francetravail
+  template:
+    metadata:
+      labels:
+        app: ingest-francetravail
+    spec:
+      containers:
+        - name: ingest-francetravail
+          image: tux212/ingest-francetravail-jobforgeek:1.0.0l
+          imagePullPolicy: Always
+          workingDir: /app
+          envFrom:
+            - secretRef:
+                name: secrets-script-ingest-ft
+          env:
+            - name: MINIO_ACCESS_KEY
+              value: ingestion_user
+            - name: MINIO_SECRET_KEY
+              value: mot_de_passe_ingestion
+            - name: MINIO_ENDPOINT
+              value: service-minio:9000
+            - name: MINIO_ROOT_USER
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_USER
+            - name: MINIO_ROOT_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_PASSWORD
+            - name: MINIO_BUCKET_RAW
+              value: raw-francetravail
+            - name: MINIO_BUCKET_LOG
+              value: logs-francetravail
+            - name: MINIO_USE_TLS
+              value: "false"
+            # --- paramètres FT (pilotables sans rebuild)
+            - name: FT_TEST_MODE
+              value: "1"
+            - name: FT_TEST_ROME
+              value: "M1805"
+            - name: FT_ROME_FILTER
+              value: "M18"
+            - name: FT_DEPARTEMENTS
+              value: "75"
+            - name: FT_WORKERS
+              value: "4"
+            - name: FT_MAX_RPS
+              value: "10"
+            - name: FT_GENERATE_CITY_TRIGGERS
+              value: "1"
+          ports:
+            - containerPort: 8000  # port exposé par le pod
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-ingest-francetravail
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: ingest-francetravail
+  ports:
+    - protocol: TCP
+      port: 8000       # port que l'API interne utilisera
+      targetPort: 8000 # port du conteneur ingest
+  type: ClusterIP      # accessible uniquement dans le cluster

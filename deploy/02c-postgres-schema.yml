@@ -1,0 +1,26 @@
+# -----------------------------------------------------------------------------
+# 02c-postgres-schema.yml
+# Application du schéma de la base db_jobforgeek
+# Remplissage de la table des CodeROME
+# -----------------------------------------------------------------------------
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: job-apply-schema
+  namespace: namespace-jobforgeek
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: apply-schema
+          image: tux212/job-apply-schema:1.0.2c
+          imagePullPolicy: Always
+          env:
+            - name: PGPASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-postgres
+                  key: POSTGRES_PASSWORD
+          # L'ENTRYPOINT dans l'image se charge de tout exécuter

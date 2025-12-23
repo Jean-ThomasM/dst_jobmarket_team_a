@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* -------------------------------------------------------------------------------- */
+/* Barre horizontale tite + menu */
+/* -------------------------------------------------------------------------------- */
+#header-row {
+    display: flex;
+    justify-content: space-between; /* espace entre le titre et le menu */
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 0px;
+    background-color: #2172c1;
+    color: white;
+}
+
+#header-bar-title {
+    width: 350px;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+
+.big-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: left; /* Titre à gauche */
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    text-align: left; /* Phrase alignée à droite */
+    padding-bottom: 10px;
+}
+
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    text-decoration: none;
+    color: #333;
+}
+
+.menu a {
+    color: #ffffff;           /* texte blanc */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;   /* transition douce au survol */
+}
+
+
+.menu a:hover {
+    color: #ffeb3b;           /* jaune clair au survol */
+}
+
+
+#header-barre{
+    display: flex;
+    padding:1px;
+    border: 0px;
+    border-top: 2px;
+    border-color: rgb(0, 0, 0);
+    border-style: solid;
+}
+
+
+/* -------------------------------------------------------------------------------- */
+/* Contenu principal */
+/* -------------------------------------------------------------------------------- */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+table {
+    border-collapse: collapse;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    vertical-align: top;
+    white-space: normal;       /* autorise les retours à la ligne */
+    overflow-wrap: break-word; /* coupe les mots trop longs si nécessaire */
+    word-wrap: break-word;     /* compatibilité ancienne */
+    text-align: justify;        /* justifie le texte */
+    line-height: 1.6;           /* espace entre les lignes (1.6 fois la hauteur normale) */
+}
+
+
+th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+    width: 150px;
+}
+
+td ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+td ul li {
+    margin-bottom: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #f0f0f0;
+    color: #555;
+    font-size: 14px;
+}

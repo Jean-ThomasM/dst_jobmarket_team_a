@@ -1,0 +1,71 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: statefulset-etl-villedereve
+  namespace: namespace-jobforgeek
+spec:
+  serviceName: service-etl-villedereve
+  replicas: 1
+  selector:
+    matchLabels:
+      app: etl-villedereve
+  template:
+    metadata:
+      labels:
+        app: etl-villedereve
+    spec:
+      containers:
+        - name: etl-villedereve
+          image: tux212/etl-villedereve-jobforgeek:1.0.6j
+          imagePullPolicy: Always
+          workingDir: /app
+          env:
+            - name: JOBUSER
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-postgres
+                  key: JOBUSER
+            - name: JOBUSER_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-postgres
+                  key: JOBUSER_PASSWORD
+            - name: POSTGRES_DB
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-postgres
+                  key: POSTGRES_DB
+            - name: PGHOST
+              value: service-postgres.namespace-jobforgeek.svc.cluster.local
+            - name: PGPORT
+              value: "5432"
+            - name: MINIO_ENDPOINT
+              value: service-minio:9000
+            - name: MINIO_ROOT_USER
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_USER
+            - name: MINIO_ROOT_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secrets-minio
+                  key: MINIO_ROOT_PASSWORD
+            - name: MINIO_USE_TLS
+              value: "false"          
+          ports:
+            - containerPort: 8000  # port exposé par le pod
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-etl-villedereve
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: etl-villedereve
+  ports:
+    - protocol: TCP
+      port: 8000       # port que l'API interne utilisera
+      targetPort: 8000 # port du conteneur etl
+  type: ClusterIP      # accessible uniquement dans le cluster

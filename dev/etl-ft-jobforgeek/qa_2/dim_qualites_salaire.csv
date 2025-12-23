@@ -1,0 +1,35 @@
+type,code,libelle,description,nb_offres
+qualite_professionnelle,,Avoir l'esprit d'équipe,Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés.,30550
+qualite_professionnelle,,Avoir le sens du service,"Capacité à identifier (voire anticiper) les besoins des usagers, clients (internes et externes) et à apporter une réponse adaptée afin de les satisfaire.",10023
+qualite_professionnelle,,Etre force de proposition,"Capacité à initier, imaginer des propositions nouvelles pour résoudre les problèmes identifiés ou améliorer une situation. Être proactif.",4939
+qualite_professionnelle,,Etre ouvert aux changements,"Capacité à s'adapter à des situations variées, à réagir à l'imprévu, gérer l'incertitude pour s'ajuster à des organisations, des collectifs de travail, des habitudes, des valeurs propres à l'entreprise.",4384
+qualite_professionnelle,,"Etre à l'écoute, faire preuve d'empathie","Capacité à écouter activement, réceptionner des informations et messages, faire preuve d'ouverture d'esprit et de diplomatie.",13559
+qualite_professionnelle,,Faire preuve d'autonomie,"Capacité à prendre en charge son activité sans devoir être encadré de façon continue (le cas échéant, à solliciter les autres acteurs de l'entreprise).",26557
+qualite_professionnelle,,Faire preuve de contrôle de soi,"Capacité à garder le contrôle de soi pour agir efficacement face à des situations irritantes, imprévues, stressantes.",2264
+qualite_professionnelle,,"Faire preuve de créativité, d'inventivité","Capacité à créer, imaginer quelque chose de nouveau (nouveau produit, nouvelle solution, …).",2380
+qualite_professionnelle,,"Faire preuve de curiosité, d'ouverture d'esprit","Capacité à aller chercher au-delà de ce qui est donné à voir, à s'ouvrir sur la nouveauté et à investiguer pour comprendre et agir de façon appropriée.",1227
+qualite_professionnelle,,Faire preuve de leadership,Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé.,1778
+qualite_professionnelle,,Faire preuve de persévérance,"Capacité à maintenir son effort jusqu'à l'achèvement complet d'une tâche quels que soient les imprévus, les obstacles de réalisation rencontrés.",2121
+qualite_professionnelle,,Faire preuve de rigueur et de précision,"Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles.",31627
+qualite_professionnelle,,Faire preuve de réactivité,"Capacité à réagir rapidement face à des évènements et à des imprévus, en hiérarchisant les actions, en fonction de leur degré d'urgence / d'importance.",11153
+qualite_professionnelle,,Faire preuve de sens des responsabilités,Capacité à engager sa responsabilité pour atteindre un objectif clairement exprimé et à signaler les éventuels freins à lever pour atteindre l'objectif.,3621
+qualite_professionnelle,,"Inspirer, donner du sens",Capacité à transmettre un message afin de susciter la réflexion et guider l'action.,491
+qualite_professionnelle,,Organiser son travail selon les priorités et les objectifs,"Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser.",18945
+qualite_professionnelle,,Travailler en équipe,Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés.,4
+salaire_complement,0,Autre,,122
+salaire_complement,1,Primes,,20025
+salaire_complement,10,Intéressement / participation,,5586
+salaire_complement,11,Commissions,,1369
+salaire_complement,12,Plan d'épargne retraite d'entreprise,,792
+salaire_complement,13,Plan d'actionnariat salarié,,150
+salaire_complement,14,Indemnité transports,,5645
+salaire_complement,2,Véhicule,,3830
+salaire_complement,3,Téléphone mobile,,3479
+salaire_complement,4,Ordinateur portable,,2694
+salaire_complement,5,Hébergement,,800
+salaire_complement,6,Chèque repas,,2
+salaire_complement,6,Titres restaurant / Prime de panier,,11880
+salaire_complement,7,Complémentaire santé,,15513
+salaire_complement,7,Mutuelle,,1
+salaire_complement,8,Restauration,,4385
+salaire_complement,9,CSE,,9822

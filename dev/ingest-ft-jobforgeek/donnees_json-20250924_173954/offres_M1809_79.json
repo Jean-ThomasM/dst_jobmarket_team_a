@@ -1,0 +1,90 @@
+{
+    "resultats": [
+        {
+            "id": "2350895",
+            "intitule": "Prévisionniste H/F",
+            "description": "Depuis 50 ans, le groupe Wesco imagine, fabrique et distribue dans plus de 50 pays des produits innovants, pensés pour accompagner les enfants de 0 à 12 ans dans leur développement. Notre mission : offrir au trio enfants - parents - professionnels une gamme complète de solutions qui allient qualité, pédagogie et créativité.\nDans le cadre du développement de notre service logistique, nous recherchons un(e) prévisionniste motivé(e), rigoureux(se) et doté(e) d'un bon sens relationnel pour accompagner notre équipe dans ses missions quotidiennes.\nBasé à Cerizay, à seulement 30 minutes de Cholet, vous travaillerez dans un environnement verdoyant et dans des locaux conviviaux conçus pour le bien-être de nos collaborateurs.\nVos missions : \nPilotages des prévisions:\n* Construire, consolider et mettre à jour les prévisions mensuelles de ventes en s'appuyant sur l'historique, les tendances du marché et les informations transmises par les équipes commerciales et marketing.\n* Ajuster les prévisions hebdomadaires en tenant compte des imprévus (ruptures, opérations promotionnelles, événements exceptionnels).\n* Intégrer les nouveaux produits dans les outils de prévision en paramétrant les horizons, historiques et familles de produits adaptés.\n* Identifier et analyser les écarts entre prévisions et ventes réelles, rechercher les causes et mettre en place des plans d'action correctifs.\n* Assurer le suivi des indicateurs clés de performance (KPI) liés à la fiabilité des prévisions.\nContribution aux projets transverses:\n* Participer à la définition des besoins métier pour le déploiement d'un nouvel outil de prévisions.\n* Contribuer aux ateliers de paramétrage, aux tests utilisateurs, à la documentation et à l'accompagnement au changement.\n* Prendre part à une veille technologique, notamment sur l'apport de l'IA dans les solutions de prévision.\nVotre profil :\n* Formation supérieure en supply chain, statistiques, commerce ou équivalent.\n* Expérience réussie en prévision des ventes, planification ou supply chain.\n* Maîtrise d'Excel et idéalement d'un ERP ou d'outils de prévision.\n* Esprit analytique, rigueur et capacité à travailler en équipe.\n* Bon relationnel et sens de la communication pour collaborer avec des interlocuteurs variés.\nPourquoi rejoindre Wesco ?\n* Une entreprise française reconnue à l'international pour son expertise éducative.\n* Un cadre de travail chaleureux et stimulant.\n* La possibilité de contribuer à des projets qui ont du sens : accompagner le développement des enfants.\nAvantages \nprimes, participation, intéressement, conciergerie, CE, flexibilité horaire, cantine d'entreprise, réduction sur vos achats de produits Wesco, mutuelle, prévoyance, ventes de produits à tarifs préférentiels, congés d'ancienneté, CET.\nEnvoyez nous votre candidature !\nType d'emploi : CDI\nAvantages :\n* Intéressement et participation\nLieu du poste : En présentiel",
+            "dateCreation": "2025-09-13T15:53:38.000Z",
+            "dateActualisation": "2025-09-13T15:53:38.000Z",
+            "lieuTravail": {
+                "libelle": "79 - Valdelaume",
+                "latitude": 46.075001,
+                "longitude": -0.015943,
+                "codePostal": "79110",
+                "commune": "79140"
+            },
+            "romeCode": "M1809",
+            "romeLibelle": "Météorologue",
+            "appellationlibelle": "Météorologiste prévisionniste",
+            "entreprise": {
+                "entrepriseAdaptee": false
+            },
+            "typeContrat": "CDI",
+            "typeContratLibelle": "CDI",
+            "natureContrat": "Contrat travail",
+            "experienceExige": "D",
+            "experienceLibelle": "Débutant accepté",
+            "salaire": {},
+            "dureeTravailLibelle": "00H/semaine",
+            "alternance": false,
+            "nombrePostes": 1,
+            "accessibleTH": false,
+            "origineOffre": {
+                "origine": "2",
+                "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/2350895",
+                "partenaires": [
+                    {
+                        "nom": "INDEED",
+                        "url": "https://fr.indeed.com/job/pr%C3%A9visionniste-hf-ca3b6eea200175fc?from=poleemploi",
+                        "logo": "https://www.francetravail.fr/logos/img/partenaires/indeed80.png"
+                    }
+                ]
+            },
+            "contexteTravail": {
+                "horaires": [
+                    "00H/semaine"
+                ]
+            },
+            "entrepriseAdaptee": false,
+            "employeurHandiEngage": false
+        }
+    ],
+    "filtresPossibles": [
+        {
+            "filtre": "typeContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "CDI",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "experience",
+            "agregation": [
+                {
+                    "valeurPossible": "4",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "qualification",
+            "agregation": [
+                {
+                    "valeurPossible": "X",
+                    "nbResultats": 1
+                }
+            ]
+        },
+        {
+            "filtre": "natureContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "E1",
+                    "nbResultats": 1
+                }
+            ]
+        }
+    ]
+}

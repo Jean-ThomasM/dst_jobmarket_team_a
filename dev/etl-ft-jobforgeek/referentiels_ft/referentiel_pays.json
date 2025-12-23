@@ -1,0 +1,886 @@
+[
+  {
+    "code": "65",
+    "libelle": "Chili"
+  },
+  {
+    "code": "5S",
+    "libelle": "Somalie"
+  },
+  {
+    "code": "3K",
+    "libelle": "Djibouti"
+  },
+  {
+    "code": "4C",
+    "libelle": "Guyana"
+  },
+  {
+    "code": "6I",
+    "libelle": "Zimbabwe"
+  },
+  {
+    "code": "5C",
+    "libelle": "Papouasie Nouvelle Guinée"
+  },
+  {
+    "code": "1O",
+    "libelle": "Guam Mariannes Nord et Samoa "
+  },
+  {
+    "code": "1X",
+    "libelle": "Tuvalu"
+  },
+  {
+    "code": "59",
+    "libelle": "Ouzbékistan"
+  },
+  {
+    "code": "5R",
+    "libelle": "Sierra Leone"
+  },
+  {
+    "code": "70",
+    "libelle": "Arabie Saoudite"
+  },
+  {
+    "code": "1A",
+    "libelle": "Akrotiri et Dekhelia"
+  },
+  {
+    "code": "3S",
+    "libelle": "Gambie"
+  },
+  {
+    "code": "11",
+    "libelle": "Grèce"
+  },
+  {
+    "code": "8A",
+    "libelle": "Corée du Sud"
+  },
+  {
+    "code": "3L",
+    "libelle": "Dominique"
+  },
+  {
+    "code": "1F",
+    "libelle": "Montserrat"
+  },
+  {
+    "code": "38",
+    "libelle": "Egypte"
+  },
+  {
+    "code": "1K",
+    "libelle": "Palestine"
+  },
+  {
+    "code": "1B",
+    "libelle": "Groenland"
+  },
+  {
+    "code": "57",
+    "libelle": "Oman"
+  },
+  {
+    "code": "49",
+    "libelle": "Madagascar"
+  },
+  {
+    "code": "1N",
+    "libelle": "Cook, Niue et Tokelau"
+  },
+  {
+    "code": "5L",
+    "libelle": "St-Vincent Grenadines"
+  },
+  {
+    "code": "45",
+    "libelle": "Tchad"
+  },
+  {
+    "code": "1I",
+    "libelle": "Antilles Néerland."
+  },
+  {
+    "code": "4L",
+    "libelle": "Kazakhstan"
+  },
+  {
+    "code": "05",
+    "libelle": "Belgique (Frontalier)"
+  },
+  {
+    "code": "86",
+    "libelle": "Singapour"
+  },
+  {
+    "code": "6Q",
+    "libelle": "Timor Oriental"
+  },
+  {
+    "code": "09",
+    "libelle": "Royaume-Uni"
+  },
+  {
+    "code": "4G",
+    "libelle": "Maurice"
+  },
+  {
+    "code": "5H",
+    "libelle": "Qatar"
+  },
+  {
+    "code": "37",
+    "libelle": "Côte d'Ivoire"
+  },
+  {
+    "code": "6E",
+    "libelle": "Uruguay"
+  },
+  {
+    "code": "5J",
+    "libelle": "Rwanda"
+  },
+  {
+    "code": "4Q",
+    "libelle": "Lesotho"
+  },
+  {
+    "code": "3J",
+    "libelle": "Cuba"
+  },
+  {
+    "code": "23",
+    "libelle": "Suisse"
+  },
+  {
+    "code": "34",
+    "libelle": "Cameroun"
+  },
+  {
+    "code": "66",
+    "libelle": "Colombie"
+  },
+  {
+    "code": "2G",
+    "libelle": "Albanie"
+  },
+  {
+    "code": "13",
+    "libelle": "Irlande"
+  },
+  {
+    "code": "4B",
+    "libelle": "Afrique du Sud"
+  },
+  {
+    "code": "6G",
+    "libelle": "Yémen"
+  },
+  {
+    "code": "5U",
+    "libelle": "Sri Lanka"
+  },
+  {
+    "code": "6C",
+    "libelle": "Trinité Tobago"
+  },
+  {
+    "code": "3P",
+    "libelle": "Estonie"
+  },
+  {
+    "code": "36",
+    "libelle": "Congo"
+  },
+  {
+    "code": "25",
+    "libelle": "Bulgarie"
+  },
+  {
+    "code": "4J",
+    "libelle": "Jersey"
+  },
+  {
+    "code": "44",
+    "libelle": "Sénégal"
+  },
+  {
+    "code": "9Z",
+    "libelle": "Antarctique"
+  },
+  {
+    "code": "4H",
+    "libelle": "Fidji"
+  },
+  {
+    "code": "35",
+    "libelle": "Centrafrique"
+  },
+  {
+    "code": "3R",
+    "libelle": "Iles Féroé"
+  },
+  {
+    "code": "80",
+    "libelle": "Cambodge"
+  },
+  {
+    "code": "40",
+    "libelle": "Libye"
+  },
+  {
+    "code": "3E",
+    "libelle": "Ukraine"
+  },
+  {
+    "code": "1R",
+    "libelle": "Micronésie"
+  },
+  {
+    "code": "2B",
+    "libelle": "Slovaquie"
+  },
+  {
+    "code": "89",
+    "libelle": "Thaïlande"
+  },
+  {
+    "code": "2A",
+    "libelle": "République Tchèque"
+  },
+  {
+    "code": "03",
+    "libelle": "Allemagne (Frontalier)"
+  },
+  {
+    "code": "3Q",
+    "libelle": "Ethiopie"
+  },
+  {
+    "code": "3U",
+    "libelle": "Ghana"
+  },
+  {
+    "code": "82",
+    "libelle": "Inde"
+  },
+  {
+    "code": "28",
+    "libelle": "Roumanie"
+  },
+  {
+    "code": "3B",
+    "libelle": "Guinée-Bissau"
+  },
+  {
+    "code": "93",
+    "libelle": "Islande"
+  },
+  {
+    "code": "39",
+    "libelle": "Gabon"
+  },
+  {
+    "code": "61",
+    "libelle": "Etats-Unis"
+  },
+  {
+    "code": "33",
+    "libelle": "Algérie"
+  },
+  {
+    "code": "5A",
+    "libelle": "Pakistan"
+  },
+  {
+    "code": "81",
+    "libelle": "Chine"
+  },
+  {
+    "code": "5B",
+    "libelle": "Panama"
+  },
+  {
+    "code": "10",
+    "libelle": "Royaume-Uni (Frontalier)"
+  },
+  {
+    "code": "55",
+    "libelle": "Niger"
+  },
+  {
+    "code": "1U",
+    "libelle": "Pitcairn"
+  },
+  {
+    "code": "2C",
+    "libelle": "Croatie"
+  },
+  {
+    "code": "6D",
+    "libelle": "Turkménistan"
+  },
+  {
+    "code": "3W",
+    "libelle": "Grenade"
+  },
+  {
+    "code": "19",
+    "libelle": "Autriche"
+  },
+  {
+    "code": "16",
+    "libelle": "Luxembourg"
+  },
+  {
+    "code": "4M",
+    "libelle": "Kenya"
+  },
+  {
+    "code": "06",
+    "libelle": "Danemark"
+  },
+  {
+    "code": "27",
+    "libelle": "Pologne"
+  },
+  {
+    "code": "30",
+    "libelle": "Monténégro Serbie"
+  },
+  {
+    "code": "15",
+    "libelle": "Italie (Frontalier)"
+  },
+  {
+    "code": "60",
+    "libelle": "Canada"
+  },
+  {
+    "code": "47",
+    "libelle": "Rép. Démocratique du Congo"
+  },
+  {
+    "code": "4O",
+    "libelle": "Koweït"
+  },
+  {
+    "code": "4I",
+    "libelle": "Jamaïque"
+  },
+  {
+    "code": "5I",
+    "libelle": "République Dominicaine"
+  },
+  {
+    "code": "54",
+    "libelle": "Nicaragua"
+  },
+  {
+    "code": "4N",
+    "libelle": "Kirghizistan"
+  },
+  {
+    "code": "2O",
+    "libelle": "Bangladesh"
+  },
+  {
+    "code": "67",
+    "libelle": "Vénézuela"
+  },
+  {
+    "code": "6K",
+    "libelle": "Cap-Vert"
+  },
+  {
+    "code": "5Y",
+    "libelle": "Swaziland"
+  },
+  {
+    "code": "4P",
+    "libelle": "Laos"
+  },
+  {
+    "code": "2I",
+    "libelle": "Principauté d'Andorre"
+  },
+  {
+    "code": "72",
+    "libelle": "Israël"
+  },
+  {
+    "code": "1S",
+    "libelle": "Nauru"
+  },
+  {
+    "code": "51",
+    "libelle": "Mozambique"
+  },
+  {
+    "code": "88",
+    "libelle": "Indonésie"
+  },
+  {
+    "code": "42",
+    "libelle": "Maroc"
+  },
+  {
+    "code": "2K",
+    "libelle": "Antigua-Barbuda"
+  },
+  {
+    "code": "58",
+    "libelle": "Ouganda"
+  },
+  {
+    "code": "4Y",
+    "libelle": "Moldavie"
+  },
+  {
+    "code": "6B",
+    "libelle": "Togo"
+  },
+  {
+    "code": "4U",
+    "libelle": "Malawi"
+  },
+  {
+    "code": "04",
+    "libelle": "Belgique"
+  },
+  {
+    "code": "3M",
+    "libelle": "Emirats Arabes Unis"
+  },
+  {
+    "code": "4R",
+    "libelle": "Libéria"
+  },
+  {
+    "code": "6O",
+    "libelle": "Mongolie"
+  },
+  {
+    "code": "3A",
+    "libelle": "Lituanie"
+  },
+  {
+    "code": "2R",
+    "libelle": "Bénin"
+  },
+  {
+    "code": "2D",
+    "libelle": "Slovénie"
+  },
+  {
+    "code": "1Q",
+    "libelle": "Marshall"
+  },
+  {
+    "code": "4A",
+    "libelle": "Nigéria"
+  },
+  {
+    "code": "3V",
+    "libelle": "Gibraltar"
+  },
+  {
+    "code": "41",
+    "libelle": "Mali"
+  },
+  {
+    "code": "21",
+    "libelle": "Norvège"
+  },
+  {
+    "code": "5D",
+    "libelle": "Paraguay"
+  },
+  {
+    "code": "2F",
+    "libelle": "Macédoine"
+  },
+  {
+    "code": "6N",
+    "libelle": "Guinée Equatoriale"
+  },
+  {
+    "code": "4D",
+    "libelle": "Haïti"
+  },
+  {
+    "code": "17",
+    "libelle": "Luxembourg (Frontalier)"
+  },
+  {
+    "code": "3I",
+    "libelle": "Costa Rica"
+  },
+  {
+    "code": "2M",
+    "libelle": "Bahamas"
+  },
+  {
+    "code": "5W",
+    "libelle": "Surinam"
+  },
+  {
+    "code": "1V",
+    "libelle": "Salomon"
+  },
+  {
+    "code": "5O",
+    "libelle": "Samoa Occident."
+  },
+  {
+    "code": "3N",
+    "libelle": "Equateur"
+  },
+  {
+    "code": "1J",
+    "libelle": "Malouines"
+  },
+  {
+    "code": "4W",
+    "libelle": "Malte"
+  },
+  {
+    "code": "43",
+    "libelle": "Mauritanie"
+  },
+  {
+    "code": "1T",
+    "libelle": "Palau"
+  },
+  {
+    "code": "1G",
+    "libelle": "Iles Turques et Caïques"
+  },
+  {
+    "code": "87",
+    "libelle": "Taïwan"
+  },
+  {
+    "code": "3D",
+    "libelle": "Russie"
+  },
+  {
+    "code": "4T",
+    "libelle": "Malaisie"
+  },
+  {
+    "code": "1W",
+    "libelle": "Tonga"
+  },
+  {
+    "code": "1C",
+    "libelle": "Anguilla"
+  },
+  {
+    "code": "5E",
+    "libelle": "Pérou"
+  },
+  {
+    "code": "2U",
+    "libelle": "Myanmar (Birmanie)"
+  },
+  {
+    "code": "4Z",
+    "libelle": "Principauté de Monaco"
+  },
+  {
+    "code": "1H",
+    "libelle": "Iles Vierges Britann."
+  },
+  {
+    "code": "5Z",
+    "libelle": "Tadjikistan"
+  },
+  {
+    "code": "2X",
+    "libelle": "Brunei Darussalam"
+  },
+  {
+    "code": "52",
+    "libelle": "Namibie"
+  },
+  {
+    "code": "3Y",
+    "libelle": "Guernesey"
+  },
+  {
+    "code": "14",
+    "libelle": "Italie"
+  },
+  {
+    "code": "6P",
+    "libelle": "Tanzanie"
+  },
+  {
+    "code": "6H",
+    "libelle": "Zambie"
+  },
+  {
+    "code": "6L",
+    "libelle": "Chypre"
+  },
+  {
+    "code": "71",
+    "libelle": "Iran"
+  },
+  {
+    "code": "3X",
+    "libelle": "Guatemala"
+  },
+  {
+    "code": "3F",
+    "libelle": "Comores"
+  },
+  {
+    "code": "26",
+    "libelle": "Hongrie"
+  },
+  {
+    "code": "2H",
+    "libelle": "Arménie"
+  },
+  {
+    "code": "63",
+    "libelle": "Argentine"
+  },
+  {
+    "code": "18",
+    "libelle": "Portugal"
+  },
+  {
+    "code": "6M",
+    "libelle": "Guinée"
+  },
+  {
+    "code": "74",
+    "libelle": "Irak"
+  },
+  {
+    "code": "84",
+    "libelle": "Viêt-Nam"
+  },
+  {
+    "code": "2Z",
+    "libelle": "Burundi"
+  },
+  {
+    "code": "5F",
+    "libelle": "Philippines"
+  },
+  {
+    "code": "62",
+    "libelle": "Mexique"
+  },
+  {
+    "code": "1E",
+    "libelle": "Iles Cayman"
+  },
+  {
+    "code": "75",
+    "libelle": "Syrie"
+  },
+  {
+    "code": "5V",
+    "libelle": "Saint-Marin"
+  },
+  {
+    "code": "6F",
+    "libelle": "Vanuatu"
+  },
+  {
+    "code": "56",
+    "libelle": "Nouvelle-Zélande"
+  },
+  {
+    "code": "4X",
+    "libelle": "Ile de Man"
+  },
+  {
+    "code": "1M",
+    "libelle": "Christmas, Cocos et Norfolk"
+  },
+  {
+    "code": "12",
+    "libelle": "Pays-Bas"
+  },
+  {
+    "code": "5Q",
+    "libelle": "Seychelles"
+  },
+  {
+    "code": "92",
+    "libelle": "Liechtenstein"
+  },
+  {
+    "code": "5T",
+    "libelle": "Soudan"
+  },
+  {
+    "code": "2L",
+    "libelle": "Azerbaïdjan"
+  },
+  {
+    "code": "2E",
+    "libelle": "Bosnie-Herzégovine"
+  },
+  {
+    "code": "6J",
+    "libelle": "Afghanistan"
+  },
+  {
+    "code": "2Q",
+    "libelle": "Bélize"
+  },
+  {
+    "code": "2J",
+    "libelle": "Angola"
+  },
+  {
+    "code": "1L",
+    "libelle": "Sainte-Hélène"
+  },
+  {
+    "code": "2P",
+    "libelle": "Barbade"
+  },
+  {
+    "code": "46",
+    "libelle": "Tunisie"
+  },
+  {
+    "code": "08",
+    "libelle": "Espagne (Frontalier)"
+  },
+  {
+    "code": "02",
+    "libelle": "Allemagne"
+  },
+  {
+    "code": "20",
+    "libelle": "Finlande"
+  },
+  {
+    "code": "2W",
+    "libelle": "Botswana"
+  },
+  {
+    "code": "5G",
+    "libelle": "Porto Rico"
+  },
+  {
+    "code": "4K",
+    "libelle": "Jordanie"
+  },
+  {
+    "code": "5N",
+    "libelle": "Salvador"
+  },
+  {
+    "code": "64",
+    "libelle": "Brésil"
+  },
+  {
+    "code": "4V",
+    "libelle": "Maldives"
+  },
+  {
+    "code": "3O",
+    "libelle": "Erythrée"
+  },
+  {
+    "code": "73",
+    "libelle": "Liban"
+  },
+  {
+    "code": "3T",
+    "libelle": "Géorgie"
+  },
+  {
+    "code": "3C",
+    "libelle": "Lettonie"
+  },
+  {
+    "code": "76",
+    "libelle": "Turquie"
+  },
+  {
+    "code": "5K",
+    "libelle": "St-Christophe, Niévès"
+  },
+  {
+    "code": "2T",
+    "libelle": "Biélorussie"
+  },
+  {
+    "code": "2Y",
+    "libelle": "Burkina-Faso"
+  },
+  {
+    "code": "22",
+    "libelle": "Suède"
+  },
+  {
+    "code": "5M",
+    "libelle": "Sainte-Lucie"
+  },
+  {
+    "code": "4E",
+    "libelle": "Honduras"
+  },
+  {
+    "code": "1D",
+    "libelle": "Bermudes"
+  },
+  {
+    "code": "2V",
+    "libelle": "Bolivie"
+  },
+  {
+    "code": "1P",
+    "libelle": "Kiribati"
+  },
+  {
+    "code": "2N",
+    "libelle": "Bahreïn"
+  },
+  {
+    "code": "2S",
+    "libelle": "Bhoutan"
+  },
+  {
+    "code": "01",
+    "libelle": "France"
+  },
+  {
+    "code": "90",
+    "libelle": "Australie"
+  },
+  {
+    "code": "53",
+    "libelle": "Népal"
+  },
+  {
+    "code": "3H",
+    "libelle": "Corée du Nord"
+  },
+  {
+    "code": "07",
+    "libelle": "Espagne"
+  },
+  {
+    "code": "5P",
+    "libelle": "São Tomé et Principe"
+  },
+  {
+    "code": "83",
+    "libelle": "Japon"
+  }
+]

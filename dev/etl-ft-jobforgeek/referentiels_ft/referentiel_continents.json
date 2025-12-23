@@ -1,0 +1,30 @@
+[
+  {
+    "code": "00",
+    "libelle": "France (continent fictif)"
+  },
+  {
+    "code": "9C",
+    "libelle": "EUROPE (hors France)"
+  },
+  {
+    "code": "9F",
+    "libelle": "Océanie"
+  },
+  {
+    "code": "AF",
+    "libelle": "Afrique"
+  },
+  {
+    "code": "AM",
+    "libelle": "Amérique"
+  },
+  {
+    "code": "AS",
+    "libelle": "Asie"
+  },
+  {
+    "code": "XX",
+    "libelle": "Monde"
+  }
+]

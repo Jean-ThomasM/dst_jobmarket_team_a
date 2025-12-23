@@ -1,0 +1,31 @@
+# -----------------------------------------------------------------------------
+# Ingress (Traefik)
+# On configure Traefik pour exposer le  site par un nom de domaine.
+# Exemple : jobforgeek.local
+# -----------------------------------------------------------------------------
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ingress-jobforgeek
+  namespace: namespace-jobforgeek
+  annotations:
+    kubernetes.io/ingress.class: traefik
+spec:
+  rules:
+  - host: jobforgeek.local
+    http:
+      paths:
+      - path: / # Toutes les requetes de type http://jobforgeek.local/ sera servi par le frontend Nginx.
+        pathType: Prefix
+        backend:
+          service:
+            name: service-frontend
+            port:
+              number: 80
+      - path: /api # Toutes les requetes http://jobforgeek.local/api/<endpoint api> sera redirigé vers FastAPI. c'est comme cela que l'on va requeter l'api.
+        pathType: Prefix
+        backend:
+          service:
+            name: service-fastapi
+            port:
+              number: 80

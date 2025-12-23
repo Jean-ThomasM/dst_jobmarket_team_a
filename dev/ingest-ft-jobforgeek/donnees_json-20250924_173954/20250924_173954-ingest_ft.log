@@ -1,0 +1,308 @@
+2025-09-24 17:39:54 | INFO | ingest_ft | Début du scraping
+2025-09-24 17:39:54 | DEBUG | ingest_ft | Auth: requesting token
+2025-09-24 17:39:55 | INFO | ingest_ft | Auth: token obtained
+2025-09-24 17:39:55 | INFO | ingest_ft | Jeton d'accès obtenu avec succès
+2025-09-24 17:39:55 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '01'}
+2025-09-24 17:39:55 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '01'}
+2025-09-24 17:39:55 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/01
+2025-09-24 17:39:55 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '02'}
+2025-09-24 17:39:55 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '02'}
+2025-09-24 17:39:56 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/02
+2025-09-24 17:39:56 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '03'}
+2025-09-24 17:39:56 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '03'}
+2025-09-24 17:39:56 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/03
+2025-09-24 17:39:56 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '04'}
+2025-09-24 17:39:56 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '04'}
+2025-09-24 17:39:56 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/04
+2025-09-24 17:39:56 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '05'}
+2025-09-24 17:39:56 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '05'}
+2025-09-24 17:39:57 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/05
+2025-09-24 17:39:57 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '06'}
+2025-09-24 17:39:57 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '06'}
+2025-09-24 17:39:57 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/06
+2025-09-24 17:39:57 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '07'}
+2025-09-24 17:39:57 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '07'}
+2025-09-24 17:39:57 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/07
+2025-09-24 17:39:57 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '08'}
+2025-09-24 17:39:57 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '08'}
+2025-09-24 17:39:58 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/08
+2025-09-24 17:39:58 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '09'}
+2025-09-24 17:39:58 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '09'}
+2025-09-24 17:39:58 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/09
+2025-09-24 17:39:58 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '10'}
+2025-09-24 17:39:58 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '10'}
+2025-09-24 17:39:58 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/10
+2025-09-24 17:39:58 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '11'}
+2025-09-24 17:39:59 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '11'}
+2025-09-24 17:39:59 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/11
+2025-09-24 17:39:59 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '12'}
+2025-09-24 17:39:59 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '12'}
+2025-09-24 17:39:59 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/12
+2025-09-24 17:39:59 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '13'}
+2025-09-24 17:39:59 | INFO | ingest_ft | HTTP 200 OK | params={'codeROME': 'M1809', 'departement': '13'}
+2025-09-24 17:39:59 | INFO | ingest_ft | HTTP 200 pour M1809/13
+2025-09-24 17:39:59 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '14'}
+2025-09-24 17:40:00 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '14'}
+2025-09-24 17:40:00 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/14
+2025-09-24 17:40:00 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '15'}
+2025-09-24 17:40:00 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '15'}
+2025-09-24 17:40:00 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/15
+2025-09-24 17:40:00 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '16'}
+2025-09-24 17:40:00 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '16'}
+2025-09-24 17:40:00 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/16
+2025-09-24 17:40:00 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '17'}
+2025-09-24 17:40:01 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '17'}
+2025-09-24 17:40:01 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/17
+2025-09-24 17:40:01 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '18'}
+2025-09-24 17:40:01 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '18'}
+2025-09-24 17:40:01 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/18
+2025-09-24 17:40:01 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '19'}
+2025-09-24 17:40:02 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '19'}
+2025-09-24 17:40:02 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/19
+2025-09-24 17:40:02 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '21'}
+2025-09-24 17:40:02 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '21'}
+2025-09-24 17:40:02 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/21
+2025-09-24 17:40:02 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '22'}
+2025-09-24 17:40:02 | INFO | ingest_ft | HTTP 200 OK | params={'codeROME': 'M1809', 'departement': '22'}
+2025-09-24 17:40:02 | INFO | ingest_ft | HTTP 200 pour M1809/22
+2025-09-24 17:40:02 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '23'}
+2025-09-24 17:40:03 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '23'}
+2025-09-24 17:40:03 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/23
+2025-09-24 17:40:03 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '24'}
+2025-09-24 17:40:03 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '24'}
+2025-09-24 17:40:03 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/24
+2025-09-24 17:40:03 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '25'}
+2025-09-24 17:40:03 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '25'}
+2025-09-24 17:40:03 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/25
+2025-09-24 17:40:03 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '26'}
+2025-09-24 17:40:04 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '26'}
+2025-09-24 17:40:04 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/26
+2025-09-24 17:40:04 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '27'}
+2025-09-24 17:40:04 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '27'}
+2025-09-24 17:40:04 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/27
+2025-09-24 17:40:04 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '28'}
+2025-09-24 17:40:04 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '28'}
+2025-09-24 17:40:05 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/28
+2025-09-24 17:40:05 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '29'}
+2025-09-24 17:40:05 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '29'}
+2025-09-24 17:40:05 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/29
+2025-09-24 17:40:05 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '2A'}
+2025-09-24 17:40:05 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '2A'}
+2025-09-24 17:40:05 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/2A
+2025-09-24 17:40:05 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '2B'}
+2025-09-24 17:40:05 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '2B'}
+2025-09-24 17:40:06 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/2B
+2025-09-24 17:40:06 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '30'}
+2025-09-24 17:40:06 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '30'}
+2025-09-24 17:40:06 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/30
+2025-09-24 17:40:06 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '31'}
+2025-09-24 17:40:06 | INFO | ingest_ft | HTTP 200 OK | params={'codeROME': 'M1809', 'departement': '31'}
+2025-09-24 17:40:06 | INFO | ingest_ft | HTTP 200 pour M1809/31
+2025-09-24 17:40:06 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '32'}
+2025-09-24 17:40:06 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '32'}
+2025-09-24 17:40:07 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/32
+2025-09-24 17:40:07 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '33'}
+2025-09-24 17:40:07 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '33'}
+2025-09-24 17:40:07 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/33
+2025-09-24 17:40:07 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '34'}
+2025-09-24 17:40:07 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '34'}
+2025-09-24 17:40:07 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/34
+2025-09-24 17:40:07 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '35'}
+2025-09-24 17:40:07 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '35'}
+2025-09-24 17:40:08 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/35
+2025-09-24 17:40:08 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '36'}
+2025-09-24 17:40:08 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '36'}
+2025-09-24 17:40:08 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/36
+2025-09-24 17:40:08 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '37'}
+2025-09-24 17:40:08 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '37'}
+2025-09-24 17:40:08 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/37
+2025-09-24 17:40:08 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '38'}
+2025-09-24 17:40:08 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '38'}
+2025-09-24 17:40:09 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/38
+2025-09-24 17:40:09 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '39'}
+2025-09-24 17:40:09 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '39'}
+2025-09-24 17:40:09 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/39
+2025-09-24 17:40:09 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '40'}
+2025-09-24 17:40:09 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '40'}
+2025-09-24 17:40:09 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/40
+2025-09-24 17:40:09 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '41'}
+2025-09-24 17:40:10 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '41'}
+2025-09-24 17:40:10 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/41
+2025-09-24 17:40:10 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '42'}
+2025-09-24 17:40:10 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '42'}
+2025-09-24 17:40:10 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/42
+2025-09-24 17:40:10 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '43'}
+2025-09-24 17:40:10 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '43'}
+2025-09-24 17:40:10 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/43
+2025-09-24 17:40:10 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '44'}
+2025-09-24 17:40:11 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '44'}
+2025-09-24 17:40:11 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/44
+2025-09-24 17:40:11 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '45'}
+2025-09-24 17:40:11 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '45'}
+2025-09-24 17:40:11 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/45
+2025-09-24 17:40:11 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '46'}
+2025-09-24 17:40:11 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '46'}
+2025-09-24 17:40:11 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/46
+2025-09-24 17:40:11 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '47'}
+2025-09-24 17:40:12 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '47'}
+2025-09-24 17:40:12 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/47
+2025-09-24 17:40:12 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '48'}
+2025-09-24 17:40:12 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '48'}
+2025-09-24 17:40:12 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/48
+2025-09-24 17:40:12 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '49'}
+2025-09-24 17:40:12 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '49'}
+2025-09-24 17:40:12 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/49
+2025-09-24 17:40:12 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '50'}
+2025-09-24 17:40:13 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '50'}
+2025-09-24 17:40:13 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/50
+2025-09-24 17:40:13 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '51'}
+2025-09-24 17:40:13 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '51'}
+2025-09-24 17:40:13 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/51
+2025-09-24 17:40:13 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '52'}
+2025-09-24 17:40:13 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '52'}
+2025-09-24 17:40:13 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/52
+2025-09-24 17:40:13 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '53'}
+2025-09-24 17:40:14 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '53'}
+2025-09-24 17:40:14 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/53
+2025-09-24 17:40:14 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '54'}
+2025-09-24 17:40:14 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '54'}
+2025-09-24 17:40:14 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/54
+2025-09-24 17:40:14 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '55'}
+2025-09-24 17:40:14 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '55'}
+2025-09-24 17:40:14 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/55
+2025-09-24 17:40:14 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '56'}
+2025-09-24 17:40:15 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '56'}
+2025-09-24 17:40:15 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/56
+2025-09-24 17:40:15 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '57'}
+2025-09-24 17:40:15 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '57'}
+2025-09-24 17:40:15 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/57
+2025-09-24 17:40:15 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '58'}
+2025-09-24 17:40:15 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '58'}
+2025-09-24 17:40:15 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/58
+2025-09-24 17:40:15 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '59'}
+2025-09-24 17:40:16 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '59'}
+2025-09-24 17:40:16 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/59
+2025-09-24 17:40:16 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '60'}
+2025-09-24 17:40:16 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '60'}
+2025-09-24 17:40:16 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/60
+2025-09-24 17:40:16 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '61'}
+2025-09-24 17:40:16 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '61'}
+2025-09-24 17:40:16 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/61
+2025-09-24 17:40:16 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '62'}
+2025-09-24 17:40:17 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '62'}
+2025-09-24 17:40:17 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/62
+2025-09-24 17:40:17 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '63'}
+2025-09-24 17:40:17 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '63'}
+2025-09-24 17:40:17 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/63
+2025-09-24 17:40:17 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '64'}
+2025-09-24 17:40:17 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '64'}
+2025-09-24 17:40:17 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/64
+2025-09-24 17:40:17 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '65'}
+2025-09-24 17:40:18 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '65'}
+2025-09-24 17:40:18 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/65
+2025-09-24 17:40:18 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '66'}
+2025-09-24 17:40:18 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '66'}
+2025-09-24 17:40:18 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/66
+2025-09-24 17:40:18 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '67'}
+2025-09-24 17:40:18 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '67'}
+2025-09-24 17:40:18 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/67
+2025-09-24 17:40:18 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '68'}
+2025-09-24 17:40:19 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '68'}
+2025-09-24 17:40:19 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/68
+2025-09-24 17:40:19 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '69'}
+2025-09-24 17:40:19 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '69'}
+2025-09-24 17:40:19 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/69
+2025-09-24 17:40:19 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '70'}
+2025-09-24 17:40:19 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '70'}
+2025-09-24 17:40:19 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/70
+2025-09-24 17:40:19 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '71'}
+2025-09-24 17:40:20 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '71'}
+2025-09-24 17:40:20 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/71
+2025-09-24 17:40:20 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '72'}
+2025-09-24 17:40:20 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '72'}
+2025-09-24 17:40:20 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/72
+2025-09-24 17:40:20 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '73'}
+2025-09-24 17:40:20 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '73'}
+2025-09-24 17:40:20 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/73
+2025-09-24 17:40:20 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '74'}
+2025-09-24 17:40:21 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '74'}
+2025-09-24 17:40:21 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/74
+2025-09-24 17:40:21 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '75'}
+2025-09-24 17:40:21 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '75'}
+2025-09-24 17:40:21 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/75
+2025-09-24 17:40:21 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '76'}
+2025-09-24 17:40:21 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '76'}
+2025-09-24 17:40:21 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/76
+2025-09-24 17:40:21 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '77'}
+2025-09-24 17:40:22 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '77'}
+2025-09-24 17:40:22 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/77
+2025-09-24 17:40:22 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '78'}
+2025-09-24 17:40:22 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '78'}
+2025-09-24 17:40:22 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/78
+2025-09-24 17:40:22 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '79'}
+2025-09-24 17:40:22 | INFO | ingest_ft | HTTP 200 OK | params={'codeROME': 'M1809', 'departement': '79'}
+2025-09-24 17:40:23 | INFO | ingest_ft | HTTP 200 pour M1809/79
+2025-09-24 17:40:23 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '80'}
+2025-09-24 17:40:23 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '80'}
+2025-09-24 17:40:23 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/80
+2025-09-24 17:40:23 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '81'}
+2025-09-24 17:40:23 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '81'}
+2025-09-24 17:40:23 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/81
+2025-09-24 17:40:23 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '82'}
+2025-09-24 17:40:23 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '82'}
+2025-09-24 17:40:24 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/82
+2025-09-24 17:40:24 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '83'}
+2025-09-24 17:40:24 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '83'}
+2025-09-24 17:40:24 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/83
+2025-09-24 17:40:24 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '84'}
+2025-09-24 17:40:24 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '84'}
+2025-09-24 17:40:24 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/84
+2025-09-24 17:40:24 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '85'}
+2025-09-24 17:40:24 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '85'}
+2025-09-24 17:40:25 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/85
+2025-09-24 17:40:25 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '86'}
+2025-09-24 17:40:25 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '86'}
+2025-09-24 17:40:25 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/86
+2025-09-24 17:40:25 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '87'}
+2025-09-24 17:40:25 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '87'}
+2025-09-24 17:40:25 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/87
+2025-09-24 17:40:25 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '88'}
+2025-09-24 17:40:25 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '88'}
+2025-09-24 17:40:25 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/88
+2025-09-24 17:40:25 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '89'}
+2025-09-24 17:40:26 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '89'}
+2025-09-24 17:40:26 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/89
+2025-09-24 17:40:26 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '90'}
+2025-09-24 17:40:26 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '90'}
+2025-09-24 17:40:26 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/90
+2025-09-24 17:40:26 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '91'}
+2025-09-24 17:40:26 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '91'}
+2025-09-24 17:40:27 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/91
+2025-09-24 17:40:27 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '92'}
+2025-09-24 17:40:27 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '92'}
+2025-09-24 17:40:27 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/92
+2025-09-24 17:40:27 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '93'}
+2025-09-24 17:40:27 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '93'}
+2025-09-24 17:40:27 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/93
+2025-09-24 17:40:27 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '94'}
+2025-09-24 17:40:27 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '94'}
+2025-09-24 17:40:28 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/94
+2025-09-24 17:40:28 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '95'}
+2025-09-24 17:40:28 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '95'}
+2025-09-24 17:40:28 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/95
+2025-09-24 17:40:28 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '971'}
+2025-09-24 17:40:28 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '971'}
+2025-09-24 17:40:28 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/971
+2025-09-24 17:40:28 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '972'}
+2025-09-24 17:40:28 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '972'}
+2025-09-24 17:40:29 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/972
+2025-09-24 17:40:29 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '973'}
+2025-09-24 17:40:29 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '973'}
+2025-09-24 17:40:29 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/973
+2025-09-24 17:40:29 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '974'}
+2025-09-24 17:40:29 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '974'}
+2025-09-24 17:40:29 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/974
+2025-09-24 17:40:29 | DEBUG | ingest_ft | GET https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search | context=dept | params={'codeROME': 'M1809', 'departement': '976'}
+2025-09-24 17:40:30 | INFO | ingest_ft | HTTP 204 OK | params={'codeROME': 'M1809', 'departement': '976'}
+2025-09-24 17:40:30 | INFO | ingest_ft | HTTP 204: pas de contenu pour M1809/976
+2025-09-24 17:40:30 | INFO | ingest_ft | Résumé: success=101 partial=0 errors=0 durée=35.12s codes={'200': 4, '204': 97}

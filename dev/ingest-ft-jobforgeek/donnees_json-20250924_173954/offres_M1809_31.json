@@ -1,0 +1,135 @@
+{
+    "resultats": [
+        {
+            "id": "8641749",
+            "intitule": "Ingénieur(e) Altimétrie Océanographie - Spatial - Toulouse (H/F)",
+            "description": "Nous recrutons un/une&#xa0;Ingénieur Altimétrie océanographie&#xa0;pour rejoindre notre&#xa0;business unit&#xa0;Espace&#xa0;au sein du Skills Center Images.Notre Skills Center apporte son expertise en&#xa0;télédétection&#xa0;et en&#xa0;traitement d'images&#xa0;satellites.Au sein de la BU ESPACE de CS Group, rattaché au Centre de Compétences Thématiques Traitement d'Images et du Signal, le candidat aura pour mission d'apporter un support aux équipes d'un de nos clients majeurs du spatial et de ses partenaires sur des missions spatiales innovantes d'altimétrie océanographiques.Vous serez sous la responsabilité d'un coordinateur CS (équipe pouvant compter jusqu'à 3 personnes en fonction des activités). Vous serez également intégré à l'équipe de CS dédiée aux activités Altimétrie et Radar.Vos missions Référent thématique et scientifique dans les domaines de l'Océanographie et de l'Atmosphère et leur interactionSupport du client et de ses partenaires sur les activités de calibration/validation des instruments;Support en analyse algorithmique et traitement du signal des chaines de traitement. Les taches comprennent du codage, de l'optimisation de code et la validation des chaines de traitement;Demeurer en liaison directe avec les différentes équipes participant à la Mission, avec une capacité décisionnaire autonome, et une activité renforcée sur les études scientifiques;L'environnement technique - &#xa0;Océanographie et AtmosphèreDynamique et physique de l'atmosphèreTélédétection des propriétés de surface de l'océanModélisation numérique de l'océan et de l'atmosphère- Codage :maîtrise des langages Python (avancé), Python scientifique (notamment netCDF, Xarray) et Shellbonne connaissance IDL, Fortran 90 et QT/PyQT/PySide, Git sont un pluscompétences en codage d'optimisation en python (MPI, multiprocessing) est un plus- conception :analyse de spécification et rédactiondéclinaison algorithmique des spécifications- documentation :réalisation et maintien de documentation contextuelle (Wiki, doc en ligne.)rédaction de manuel (installation/utilisation)&#xa0;rédaction de note techniquerédaction d'articles et de posters scientifiques, réalisations d'illustrations et de visuels pour communications d'un de nos clients majeurs",
+            "dateCreation": "2025-06-24T14:40:40.000Z",
+            "dateActualisation": "2025-07-30T03:31:26.000Z",
+            "lieuTravail": {
+                "libelle": "31 - TOULOUSE",
+                "latitude": 43.602372,
+                "longitude": 1.406624,
+                "codePostal": "31000",
+                "commune": "31555"
+            },
+            "romeCode": "M1809",
+            "romeLibelle": "Météorologue",
+            "appellationlibelle": "Spécialiste METOC Météorologie Océanographie",
+            "entreprise": {
+                "description": "Sopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans pr&egrave;s de 30 pays, est reconnu pour ses activit&eacute;s de conseil, de services et solutions num&eacute;riques. Il aide ses clients &agrave; mener leur transformation digitale et &agrave; obtenir des b&eacute;n&eacute;fices concrets et durables.\nLe Groupe apporte une r&eacute;ponse globale aux enjeux de comp&eacute;titivit&eacute; des grandes entreprises et organisations, en combinant une connaissanc...",
+                "entrepriseAdaptee": false
+            },
+            "typeContrat": "CDI",
+            "typeContratLibelle": "Contrat à durée indéterminée",
+            "natureContrat": "Contrat travail",
+            "experienceExige": "D",
+            "experienceLibelle": "Débutant accepté",
+            "salaire": {},
+            "alternance": false,
+            "nombrePostes": 1,
+            "accessibleTH": false,
+            "origineOffre": {
+                "origine": "2",
+                "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/8641749",
+                "partenaires": [
+                    {
+                        "nom": "DIRECTEMPLOI",
+                        "url": "https://www.directemploi.com/candidatOffre/51798866?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
+                        "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
+                    }
+                ]
+            },
+            "contexteTravail": {},
+            "entrepriseAdaptee": false,
+            "employeurHandiEngage": false
+        },
+        {
+            "id": "8641077",
+            "intitule": "Ingénieur/e en Télédétection et Physique Atmosphérique - Spatial - Toulouse (H/F)",
+            "description": "Nous recrutons un/e&#xa0;Ingénieur/e en Télédétection et Physique Atmosphérique&#xa0;pour rejoindre notre Business unit&#xa0;Espace&#xa0;au sein de notre agence Downstream&#xa0;spécialisée dans le traitement et l'hybridation des données spatiales.Elle couvre l'ensemble de la chaîne de valeur du spatial&#xa0;:Du capteur aux applications&#xa0;: ingénierie, prototypage, traitement, contrôle qualité, production, archivage, dissémination et exploitation opérationnelle des données.Dans les domaines d'expertise&#xa0;: architecture de segment sol et utilisateurs, observation de la Terre (OT), centres de mission et de production de données, jumeaux numériques, intelligence géospatiale, prototypage et performance des traitements des données OT.Dans différents programmes&#xa0;: Copernicus, CO3D, SWOT, Destination Earthli>Ce large positionnement permet d'avoir au sein d'une même entité une équipe pluridisciplinaire avec des profils et expériences différents mais totalement complémentaires. Au-delà des activités d'étude et de définition d'algorithmes spécifiques à une mission, cette entité réalise le développement, la maintenance et l'exploitation de systèmes complets. L'agence possède via ce positionnement une vue d'ensemble des attentes et des défis de ses clients traditionnels (CNES, ESA, Airbusdu NewSpace ou bien intégrant dans leur activité les données d'observation de la Terre.Vos missions Vous assurez&#xa0;la réalisation d'études&#xa0;et de développements&#xa0;demandant une maîtrise des&#xa0;processus physiques&#xa0;responsables du&#xa0;rayonnement des surfaces et de l'atmosphère, ainsi que&#xa0;son interaction avec les capteurs. Vous intervenez également dans&#xa0;la réalisation d'études pour la définition d'algorithmes de traitements scientifiques&#xa0;et sur&#xa0;des études de Qualité Image.L'environnement techniqueMaîtrise des processus radiatifs dans les domaines optiques, infrarouge thermique et micro-ondesConnaissance du milieu scientifique spécialisé en optique et physique de l'atmosphère et des surfacesConnaissance en algorithmie scientifique et traitement de l'imageConnaissance en Qualité Image radiométriqueBon niveau en programmation C++, C, FortranBon niveau en programmation IDL, ENVIPratique de l'anglais technique",
+            "dateCreation": "2025-06-24T14:37:59.000Z",
+            "dateActualisation": "2025-09-21T03:38:47.000Z",
+            "lieuTravail": {
+                "libelle": "31 - Toulouse",
+                "latitude": 43.61625,
+                "longitude": 1.453602,
+                "codePostal": "31000",
+                "commune": "31555"
+            },
+            "romeCode": "M1809",
+            "romeLibelle": "Météorologue",
+            "appellationlibelle": "Météorologiste aéronautique",
+            "entreprise": {
+                "description": "Sopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans pr&egrave;s de 30 pays, est reconnu pour ses activit&eacute;s de conseil, de services et solutions num&eacute;riques. Il aide ses clients &agrave; mener leur transformation digitale et &agrave; obtenir des b&eacute;n&eacute;fices concrets et durables.\nLe Groupe apporte une r&eacute;ponse globale aux enjeux de comp&eacute;titivit&eacute; des grandes entreprises et organisations, en combinant une connaissanc...",
+                "entrepriseAdaptee": false
+            },
+            "typeContrat": "CDI",
+            "typeContratLibelle": "CDI",
+            "natureContrat": "Contrat travail",
+            "experienceExige": "D",
+            "experienceLibelle": "Débutant accepté",
+            "salaire": {},
+            "dureeTravailLibelle": "00H/semaine",
+            "alternance": false,
+            "nombrePostes": 1,
+            "accessibleTH": false,
+            "origineOffre": {
+                "origine": "2",
+                "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/8641077",
+                "partenaires": [
+                    {
+                        "nom": "DIRECTEMPLOI",
+                        "url": "https://www.directemploi.com/candidatOffre/51798864?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi",
+                        "logo": "https://www.francetravail.fr/logos/img/partenaires/directemploi80.png"
+                    }
+                ]
+            },
+            "contexteTravail": {
+                "horaires": [
+                    "00H/semaine"
+                ]
+            },
+            "entrepriseAdaptee": false,
+            "employeurHandiEngage": false
+        }
+    ],
+    "filtresPossibles": [
+        {
+            "filtre": "typeContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "CDI",
+                    "nbResultats": 2
+                }
+            ]
+        },
+        {
+            "filtre": "experience",
+            "agregation": [
+                {
+                    "valeurPossible": "4",
+                    "nbResultats": 2
+                }
+            ]
+        },
+        {
+            "filtre": "qualification",
+            "agregation": [
+                {
+                    "valeurPossible": "X",
+                    "nbResultats": 2
+                }
+            ]
+        },
+        {
+            "filtre": "natureContrat",
+            "agregation": [
+                {
+                    "valeurPossible": "E1",
+                    "nbResultats": 2
+                }
+            ]
+        }
+    ]
+}

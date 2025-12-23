@@ -1,0 +1,457 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* -------------------------------------------------------------------------------- */
+/* Barre horizontale tite + menu */
+/* -------------------------------------------------------------------------------- */
+#header-row {
+    display: flex;
+    justify-content: space-between; /* espace entre le titre et le menu */
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 0px;
+    background-color: #2172c1;
+    color: white;
+}
+
+#header-bar-title {
+    width: 350px;
+    height: 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    color: white;
+}
+
+.big-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: left; /* Titre à gauche */
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    text-align: left; /* Phrase alignée à droite */
+    padding-bottom: 10px;
+}
+
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    text-decoration: none;
+    color: #333;
+}
+
+.menu a {
+    color: #ffffff;           /* texte blanc */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;   /* transition douce au survol */
+}
+
+
+.menu a:hover {
+    color: #ffeb3b;           /* jaune clair au survol */
+}
+
+
+#header-barre{
+    display: flex;
+    padding:1px;
+    border: 0px;
+    border-top: 2px;
+    border-color: rgb(0, 0, 0);
+    border-style: solid;
+}
+
+
+/* -------------------------------------------------------------------------------- */
+/* Search column : formulaire horizontal, prend toute la largeur */
+/* -------------------------------------------------------------------------------- */
+#search-column {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* Formulaire horizontal */
+#search-column .search-form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+}
+
+#searchForm {
+background-color: #7FDEB8;
+padding: 20px;
+border-radius: 12px; /* arrondis */
+}
+
+
+/* Uniformisation des champs texte et select (mais pas le bouton) */
+#search-column .search-form input[type="text"],
+#search-column .search-form select {
+    padding: 8px;
+    flex: 1 1 auto;       /* flexible pour s’adapter à l’espace disponible */
+    min-width: 150px;     /* largeur minimale */
+    max-width: 200px;     /* largeur maximale */
+    box-sizing: border-box;
+}
+
+/* bouton aligné avec le reste du formulaire */
+#search-column .search-form input[type="submit"] {
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    flex: 0 0 auto; /* taille fixe, pas flexible */
+}
+
+#search-column .search-form input[type="submit"]:hover {
+    background-color: #038958;
+}
+
+
+
+/* bouton réinitialisation des filtres, même style que submit mais en rouge */
+#search-column .search-form .button-form-clean {
+    background-color: #e74c3c; /* rouge */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    flex: 0 0 auto; /* taille fixe, pas flexible */
+}
+
+#search-column .search-form .button-form-clean:hover {
+    background-color: #c0392b; /* rouge foncé au survol */
+}
+
+
+
+
+
+
+
+/* -------------------------------------------------------------------------------- */
+/* Conteneur des résultats + contenu central */
+/* -------------------------------------------------------------------------------- */
+#results-and-content {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-bottom: 20px;
+    padding-left: 0px;
+    padding-right: 20px;
+    padding-top: 0px;
+    margin-top:20px;
+    align-items: flex-start; /* aligne le haut des colonnes */
+    box-sizing: border-box;
+}
+
+/* Colonne de gauche */
+#search-results {
+    width: 260px;
+    flex-shrink: 0;
+    background-color: #f4f4f4;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 0px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+#search-results ul {
+    list-style: none; /* supprime les puces */
+    margin: 0;        /* supprime les marges par défaut */
+    padding: 0;       /* supprime le padding par défaut */
+}
+
+#search-results li {
+    margin-bottom: 10px;        /* supprime les marges par défaut */
+}
+
+
+/* couleur de la fleche */
+.list-offre-resultats::before {
+    content: "➤";
+    padding-right: 5px;
+    color: #04aa44;
+}
+
+/* liens dans la liste */
+.list-offre-resultats a {
+    text-decoration: none; /* supprime le souligné */
+    color: #333;           /* couleur normale du lien */
+    transition: color 0.3s; /* transition douce au survol */
+}
+
+/* survol du lien */
+.list-offre-resultats a:hover {
+    color: #4b06ec; /* couleur au survol */
+    text-decoration: none; /* reste non souligné */
+    cursor: pointer;       /* change le curseur */
+}
+
+
+#pagination-controls {
+    margin-top:25px;
+}
+
+
+#pagination-controls li {
+    text-decoration: none; /* supprime le souligné */
+    color: #333;           /* couleur normale du lien */
+    transition: color 0.3s; /* transition douce au survol */
+}
+
+
+#pagination-list {
+    list-style: none;       /* supprime les puces */
+    padding: 0;             /* supprime le padding par défaut */
+    margin: 10px 0;         /* un petit espace autour de la liste */
+    display: flex;          /* aligne les li horizontalement */
+    gap: 5px;               /* espace entre les boutons */
+    flex-wrap: wrap;        /* permet aux boutons de passer à la ligne si nécessaire */
+}
+
+#pagination-list li {
+    display: inline-block;  /* optionnel avec flex, mais sûr */
+}
+
+#pagination-list li button {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    background-color: #f5f5f5;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#pagination-list li button:hover {
+    background-color: #04aa44;
+    color: white;
+}
+
+#pagination-list li button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: default;
+}
+
+
+/* Colonne de droite */
+#main-content {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    overflow: visible; /* pas de scroll interne */
+}
+
+/* -------------------------------------------------------------------------------- */
+/* Détails des offres et style général des divs */
+/* -------------------------------------------------------------------------------- */
+#left-column,
+.description-detail,
+.description-resume {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.description-detail {
+    flex: 1;
+}
+
+.description-resume {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.descriptions-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+
+#data_description_job {
+    white-space: normal;       /* autorise les retours à la ligne */
+    overflow-wrap: break-word; /* coupe les mots trop longs si nécessaire */
+    word-wrap: break-word;     /* compatibilité ancienne */
+    text-align: justify;        /* justifie le texte */
+    line-height: 1.6;           /* espace entre les lignes (1.6 fois la hauteur normale) */
+}
+
+
+#data_entreprise {
+    white-space: normal;       /* autorise les retours à la ligne */
+    overflow-wrap: break-word; /* coupe les mots trop longs si nécessaire */
+    word-wrap: break-word;     /* compatibilité ancienne */
+    text-align: justify;       /* justifie le texte */
+    line-height: 1.6;
+}
+
+
+#map {
+    width: 100%;
+    height: 1000px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 20px;
+    background-color: #e0e0e0;
+    box-sizing: border-box;
+}
+
+div.ol-attribution {
+    position: absolute !important;
+    bottom: 0.5em !important;
+    right: 0.5em !important;
+    background: rgba(255, 255, 255, 0.8) !important;
+    padding: 2px 6px !important;
+    border-radius: 4px !important;
+    z-index: 10 !important;
+    display: inline-block !important;
+    max-width: fit-content !important;
+}
+
+div.ol-attribution ul {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+table {
+    border-collapse: collapse;
+    width: auto;
+}
+
+td {
+    border: 0px solid black;
+    padding: 8px;
+    text-align: left;
+    white-space: normal;       /* autorise le retour à la ligne */
+    overflow-wrap: break-word; /* coupe les mots trop longs si nécessaire */
+    word-break: break-word;    /* force la casse de très longues chaînes */
+    width: fit-content;
+}
+
+th {
+    border: 0px solid black;
+    padding: 8px;
+    background-color: #f2f2f2;
+    width: fit-content;
+    color: rgb(22, 68, 167);
+    white-space: nowrap;
+    text-align: right;
+}
+
+/* titres */
+h3 {
+    display: inline-block;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.button_fiche::before {
+    content: "\1F4C4"; /* emoji pour un document */
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.button_fiche {
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: none; /* permet de cacher le bouton au chargement de la page, c'est le script select_jobs_details_from_offres.js qui se charge de l'afficher à l'afficage d'une offre*/
+    font-size: 16px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    line-height: 1.2;
+}
+
+.button_fiche:hover {
+    background-color: #038958;
+}
+
+
+#description-scores-categories {
+    margin-top: 1rem;
+}
+
+#controls-scores {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#chart-container {
+    height: 260px;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.chart-card {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 0.75rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-card h4 {
+    font-size: 0.9rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.chart-card canvas {
+    flex: 1;
+}

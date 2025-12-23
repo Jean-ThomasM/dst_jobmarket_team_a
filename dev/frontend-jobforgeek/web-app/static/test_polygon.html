@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Test API city_polygon</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/ol@v9.2.4/ol.css">
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: sans-serif;
+        }
+        #map {
+            width: 100%;
+            height: 80vh;
+        }
+        #info {
+            padding: 8px 12px;
+            background: #f5f5f5;
+            border-bottom: 1px solid #ddd;
+        }
+        #info span {
+            font-weight: bold;
+        }
+        #error {
+            color: red;
+            margin-left: 10px;
+        }
+        #debug {
+            font-size: 12px;
+            padding: 4px 12px;
+            background: #fafafa;
+            border-bottom: 1px solid #eee;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div id="info">
+    Test API <code>/api/city_polygon/{code_insee}</code> – INSEE :
+    <span id="insee-value">?</span>
+    <span id="error"></span>
+</div>
+<div id="debug"></div>
+<div id="map"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/ol@v9.2.4/dist/ol.js"></script>
+
+<script>
+    function getInseeFromUrl() {
+        const search = window.location.search;
+        const params = new URLSearchParams(search);
+        return params.get("insee") || "";
+    }
+
+    // Debug visuel de l'URL et de search
+    const debugDiv = document.getElementById("debug");
+    debugDiv.textContent =
+        "href=" + window.location.href +
+        " | search=" + window.location.search;
+
+    const codeInsee = getInseeFromUrl();
+    document.getElementById("insee-value").textContent = codeInsee || "(non fourni)";
+
+    if (!codeInsee) {
+        document.getElementById("error").textContent =
+            " — ajoute ?insee=XXXXX à l'URL (ex: ?insee=74010)";
+    }
+
+    const map = new ol.Map({
+        target: 'map',
+        layers: [
+            new ol.layer.Tile({
+                source: new ol.source.OSM()
+            })
+        ],
+        view: new ol.View({
+            center: ol.proj.fromLonLat([2.2137, 46.2276]),
+            zoom: 5
+        })
+    });
+
+    const polygonSource = new ol.source.Vector();
+    const polygonLayer = new ol.layer.Vector({
+        source: polygonSource,
+        style: new ol.style.Style({
+            stroke: new ol.style.Stroke({
+                color: 'rgba(255, 0, 0, 0.9)',
+                width: 2
+            }),
+            fill: new ol.style.Fill({
+                color: 'rgba(255, 0, 0, 0.15)'
+            })
+        })
+    });
+    map.addLayer(polygonLayer);
+
+    function loadPolygonForInsee(insee) {
+        if (!insee) return;
+
+        fetch(`/api/city_polygon/${insee}`)
+            .then(resp => {
+                if (!resp.ok) {
+                    throw new Error("HTTP " + resp.status);
+                }
+                return resp.json();
+            })
+            .then(data => {
+                if (!data.coords || !Array.isArray(data.coords)) {
+                    throw new Error("coords vide ou invalide");
+                }
+
+                polygonSource.clear();
+
+                const coordsLatLon = data.coords;
+                const coordsLonLat = coordsLatLon.map(([lat, lon]) => [lon, lat]);
+
+                const polygonGeom = new ol.geom.Polygon([coordsLonLat]);
+                polygonGeom.transform('EPSG:4326', 'EPSG:3857');
+
+                const feature = new ol.Feature({ geometry: polygonGeom });
+                polygonSource.addFeature(feature);
+
+                const extent = polygonSource.getExtent();
+                map.getView().fit(extent, {
+                    padding: [40, 40, 40, 40],
+                    maxZoom: 14
+                });
+            })
+            .catch(err => {
+                console.error("Erreur polygone :", err);
+                document.getElementById("error").textContent =
+                    " — erreur API : " + err.message;
+            });
+    }
+
+    if (codeInsee) {
+        loadPolygonForInsee(codeInsee);
+    }
+</script>
+
+</body>
+</html>

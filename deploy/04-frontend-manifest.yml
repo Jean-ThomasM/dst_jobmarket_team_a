@@ -1,0 +1,39 @@
+# -----------------------------------------------------------------------------
+# Service pour le frontend
+# Nginx (qui sert le site) est exposé via un Service ClusterIP (interne).
+# Seul l’Ingress y accèdera.
+# -----------------------------------------------------------------------------
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-frontend
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: label-frontend
+  ports:
+  - port: 80
+    targetPort: 80
+  type: ClusterIP
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: deployment-frontend
+  namespace: namespace-jobforgeek
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: label-frontend
+  template:
+    metadata:
+      labels:
+        app: label-frontend
+    spec:
+      containers:
+      - name: frontend
+        image: tux212/frontend-jobforgeek:1.0.4
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 80

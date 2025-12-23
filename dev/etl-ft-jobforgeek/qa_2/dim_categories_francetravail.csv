@@ -1,0 +1,1109 @@
+type,code,libelle,description,nb_offres
+qualite_professionnelle,,Avoir l'esprit d'équipe,Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés.,119
+qualite_professionnelle,,Avoir le sens du service,"Capacité à identifier (voire anticiper) les besoins des usagers, clients (internes et externes) et à apporter une réponse adaptée afin de les satisfaire.",48
+qualite_professionnelle,,Etre force de proposition,"Capacité à initier, imaginer des propositions nouvelles pour résoudre les problèmes identifiés ou améliorer une situation. Être proactif.",41
+qualite_professionnelle,,Etre ouvert aux changements,"Capacité à s'adapter à des situations variées, à réagir à l'imprévu, gérer l'incertitude pour s'ajuster à des organisations, des collectifs de travail, des habitudes, des valeurs propres à l'entreprise.",11
+qualite_professionnelle,,"Etre à l'écoute, faire preuve d'empathie","Capacité à écouter activement, réceptionner des informations et messages, faire preuve d'ouverture d'esprit et de diplomatie.",13
+qualite_professionnelle,,Faire preuve d'autonomie,"Capacité à prendre en charge son activité sans devoir être encadré de façon continue (le cas échéant, à solliciter les autres acteurs de l'entreprise).",183
+qualite_professionnelle,,Faire preuve de contrôle de soi,"Capacité à garder le contrôle de soi pour agir efficacement face à des situations irritantes, imprévues, stressantes.",5
+qualite_professionnelle,,"Faire preuve de créativité, d'inventivité","Capacité à créer, imaginer quelque chose de nouveau (nouveau produit, nouvelle solution, …).",23
+qualite_professionnelle,,"Faire preuve de curiosité, d'ouverture d'esprit","Capacité à aller chercher au-delà de ce qui est donné à voir, à s'ouvrir sur la nouveauté et à investiguer pour comprendre et agir de façon appropriée.",7
+qualite_professionnelle,,Faire preuve de leadership,Capacité à mobiliser une équipe/des interlocuteurs et à les entraîner dans la poursuite d'un objectif partagé.,19
+qualite_professionnelle,,Faire preuve de persévérance,"Capacité à maintenir son effort jusqu'à l'achèvement complet d'une tâche quels que soient les imprévus, les obstacles de réalisation rencontrés.",6
+qualite_professionnelle,,Faire preuve de rigueur et de précision,"Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles.",179
+qualite_professionnelle,,Faire preuve de réactivité,"Capacité à réagir rapidement face à des évènements et à des imprévus, en hiérarchisant les actions, en fonction de leur degré d'urgence / d'importance.",33
+qualite_professionnelle,,Faire preuve de sens des responsabilités,Capacité à engager sa responsabilité pour atteindre un objectif clairement exprimé et à signaler les éventuels freins à lever pour atteindre l'objectif.,13
+qualite_professionnelle,,"Inspirer, donner du sens",Capacité à transmettre un message afin de susciter la réflexion et guider l'action.,5
+qualite_professionnelle,,Organiser son travail selon les priorités et les objectifs,"Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser.",111
+salaire_complement,1,Primes,,106
+salaire_complement,10,Intéressement / participation,,71
+salaire_complement,11,Commissions,,3
+salaire_complement,12,Plan d'épargne retraite d'entreprise,,10
+salaire_complement,13,Plan d'actionnariat salarié,,2
+salaire_complement,14,Indemnité transports,,43
+salaire_complement,2,Véhicule,,27
+salaire_complement,3,Téléphone mobile,,22
+salaire_complement,4,Ordinateur portable,,63
+salaire_complement,6,Titres restaurant / Prime de panier,,132
+salaire_complement,7,Complémentaire santé,,86
+salaire_complement,8,Restauration,,25
+salaire_complement,9,CSE,,73
+competence,,1ère expérience en Réseaux et Télécommunications,E,1
+competence,,Accompagnement utilisateurs,S,1
+competence,405431,Accompagner et former un client sur l'applicatif métier ou l'interface utilisateur,S,1
+competence,300019,Accompagner l'appropriation d'un outil par ses utilisateurs,E,6
+competence,300019,Accompagner l'appropriation d'un outil par ses utilisateurs,S,9
+competence,,"Active Directory, DNS, DHCP, GPO",E,1
+competence,300492,Actualiser régulièrement ses connaissances,E,9
+competence,300492,Actualiser régulièrement ses connaissances,S,13
+competence,477560,Adaptabilité et flexibilité,E,1
+competence,477560,Adaptabilité et flexibilité,S,1
+competence,404076,Administrateur de réseaux informatiques et sécurité des systèmes d'information et de communication,S,2
+competence,491505,Administrateur de systèmes d'information sécurisés,E,3
+competence,491505,Administrateur de systèmes d'information sécurisés,S,4
+competence,491506,"Administrateur systèmes, réseaux et sécurité",E,5
+competence,491506,"Administrateur systèmes, réseaux et sécurité",S,2
+competence,120295,Administration de serveurs de messagerie,S,3
+competence,,Administration serveurs Windows Server 2019/2022,E,1
+competence,,Administration Système Linux,E,1
+competence,300204,Administrer un système d'informations,E,22
+competence,300204,Administrer un système d'informations,S,123
+competence,,Administrtion réseau,E,1
+competence,400451,Agir rapidement en cas de panne pour minimiser les interruptions,E,1
+competence,400451,Agir rapidement en cas de panne pour minimiser les interruptions,S,8
+competence,,Aisance informatique,S,1
+competence,300575,Allouer et organiser les ressources d'un projet selon les besoins et contraintes,E,2
+competence,300575,Allouer et organiser les ressources d'un projet selon les besoins et contraintes,S,3
+competence,,ALTERYX,E,1
+competence,,Améliorer un système d'information,E,1
+competence,101315,Analyse de données expérimentales,S,1
+competence,400367,Analyser des données pour soutenir des décisions stratégiques,E,1
+competence,400367,Analyser des données pour soutenir des décisions stratégiques,S,8
+competence,120327,Analyser des données techniques pour optimiser les processus,E,2
+competence,486021,Analyser l'impact des mises à jour sur les systèmes,S,3
+competence,404326,Analyser les besoins d'architecture fonctionnelle du SI et leurs impacts,S,1
+competence,505243,Analyser les besoins des utilisateurs pour la conception de systèmes,S,5
+competence,501945,Analyser les besoins des utilisateurs pour le système informatique,S,3
+competence,486880,Analyser les besoins fonctionnels des utilisateurs,S,3
+competence,400199,Analyser les besoins informatiques,S,10
+competence,,Analyser les performances d'un système d'informati,E,1
+competence,125902,Analyser les performances système régulièrement,E,1
+competence,125902,Analyser les performances système régulièrement,S,1
+competence,404222,"Analyser les risques et les dysfonctionnements, les marges d'amélioration des systèmes de sécurité",S,1
+competence,300067,"Analyser, exploiter, structurer des données",E,13
+competence,300067,"Analyser, exploiter, structurer des données",S,28
+competence,110150,Anglais technique,E,4
+competence,110150,Anglais technique,S,6
+competence,403161,"Anglais technique avancé, parlé, écrit",E,1
+competence,,Angular,E,1
+competence,400707,Animer une démarche agile et innovante,E,1
+competence,300440,"Animer, coordonner une équipe",S,3
+competence,,ANSIBLE,S,1
+competence,402039,Anticiper les risques de cybersécurité,S,1
+competence,,Application WEB,E,1
+competence,300688,Application web,E,3
+competence,300688,Application web,S,39
+competence,300184,Apporter une assistance technique aux équipes,E,12
+competence,300184,Apporter une assistance technique aux équipes,S,64
+competence,124310,Architecture réseau,S,13
+competence,109862,Architecture web,E,1
+competence,486497,Argumenter sur le choix des technologies à adopter,S,2
+competence,113297,ASP.NET,S,1
+competence,121050,Assurer la conformité des opérations de maintenance,S,4
+competence,502632,Assurer la conformité des systèmes avec les normes en vigueur,S,3
+competence,486019,Assurer la conformité des systèmes avec les réglementations,S,3
+competence,485330,Assurer la formation des utilisateurs sur les nouveaux outils,S,4
+competence,483602,Assurer la formation du personnel sur la protection des données,E,1
+competence,484929,Assurer la liaison avec les fournisseurs de services,E,1
+competence,507960,Assurer la liaison entre les différents départements techniques,S,1
+competence,484472,Assurer la maintenance préventive des systèmes,E,4
+competence,484472,Assurer la maintenance préventive des systèmes,S,4
+competence,404328,Assurer la maintenance préventive et les améliorations des infrastructures numériques,E,1
+competence,501944,Assurer la sécurité des réseaux informatiques,E,1
+competence,501944,Assurer la sécurité des réseaux informatiques,S,5
+competence,503739,Assurer le support technique de niveau avancé,S,1
+competence,483667,Assurer une communication claire et efficace avec l'équipe,S,4
+competence,404218,Assurer une veille technologique continue,E,1
+competence,404218,Assurer une veille technologique continue,S,1
+competence,120306,Attribuer des ressources logistiques et matérielles de réseaux,S,2
+competence,478625,Audit de sécurité informatique,S,1
+competence,,Automic Workload Automation (AWA).,E,1
+competence,,Autonomie,E,1
+competence,,Bash,E,1
+competence,,BOETH,E,1
+competence,,Bonne connaissance du fonctionnement d'un ERP,S,1
+competence,,"Bonne maîtrise des outils de conception (AutoCAD, ",E,1
+competence,491028,"BTS services informatiques aux organisations option A : solutions d'infrastructure, systèmes et réseaux",S,2
+competence,404081,BTS services informatiques aux organisations option B : solutions logicielles et applications métiers,S,1
+competence,113255,Business Intelligence (BI) - Informatique décisionnelle,E,1
+competence,,C++,E,1
+competence,,CAO,S,2
+competence,,Capacité d'analyse / Esprit de synthèse,E,1
+competence,,capacité rédactionnelle ,S,1
+competence,,Capacité à accompagner et à travailler en équipe,E,1
+competence,,capacité à organiser et planifier les opérations,S,1
+competence,,Capacité à travailler avec des outils SIG (Système,E,1
+competence,479792,Capacité à travailler en équipe agile,E,1
+competence,479792,Capacité à travailler en équipe agile,S,1
+competence,,Carte professionnelle APS,S,1
+competence,121639,Cartographie des risques,E,1
+competence,121639,Cartographie des risques,S,1
+competence,,"Catia v5, Solidworks, Inventor ou OnShape",S,1
+competence,,CEGID QUADRA PROPRETÉ ,S,1
+competence,491508,Certificat de compétence administrateur de bases de données,S,1
+competence,,CI/CD,E,1
+competence,,Cloud,E,1
+competence,400261,Coder,E,7
+competence,400261,Coder,S,3
+competence,,Collaboration,E,1
+competence,484914,Collaborer avec les développeurs pour améliorer la qualité du logiciel,S,2
+competence,403927,Collaborer dans un groupe pour réaliser un projet,E,2
+competence,403927,Collaborer dans un groupe pour réaliser un projet,S,2
+competence,300579,Communiquer auprès de ses interlocuteurs internes et externes,E,3
+competence,300579,Communiquer auprès de ses interlocuteurs internes et externes,S,12
+competence,403448,Communiquer efficacement avec l'équipe et les clients,S,5
+competence,,Compréhension de l’anglais technique,E,1
+competence,101360,Comptabilité générale,S,1
+competence,492556,Compétences en management d'équipe,E,1
+competence,,Compétences en SQL Server et MySQL,E,1
+competence,,Compétences environnement téléphonie fixe & mobile,S,1
+competence,,"Compétences environnement Windows,Office et Azure ",S,1
+competence,115530,Concevoir et décliner la mise en oeuvre de la stratégie technique de l'opérateur télécoms,S,1
+competence,300586,Concevoir et développer une solution digitale,S,1
+competence,300488,Concevoir et gérer un projet,E,14
+competence,300488,Concevoir et gérer un projet,S,95
+competence,300587,Concevoir et maintenir un système de cybersécurité,S,2
+competence,300393,Concevoir et mettre en oeuvre une stratégie digitale,S,1
+competence,400165,Concevoir la cartographie fonctionnelle du SI,E,2
+competence,400165,Concevoir la cartographie fonctionnelle du SI,S,1
+competence,300195,"Concevoir un logiciel, un système d'informations, une application",E,1
+competence,300195,"Concevoir un logiciel, un système d'informations, une application",S,6
+competence,300592,Concevoir un équipement selon ses usages et contraintes,S,4
+competence,109846,Concevoir une application web,E,2
+competence,109846,Concevoir une application web,S,40
+competence,300191,"Concevoir, améliorer un équipement, une machine, une installation",S,1
+competence,492646,Configuration de logiciels de réseau,S,1
+competence,,Configuration des logiciels,S,1
+competence,,"Configurer, diagnostiquer le matériel informatique",E,1
+competence,,Confluence,S,1
+competence,,"Connaissance approfondie IPON , GEORESO, GEOFIBRE",E,1
+competence,,"Connaissance de Linux (Ubuntu, Debian) apprécié",S,1
+competence,,connaissance du logiciel AGIRH ou PASTEL,E,1
+competence,,Connaissances des exigences réglementaires en sécu,E,1
+competence,,Connaissances en Cybersécurité,E,1
+competence,,connaissances systèmes Windows clients et serveurs,S,1
+competence,,Containerisation : Docker,E,1
+competence,300322,"Contrôler des indicateurs de performance, analyser et corriger des écarts",E,1
+competence,300322,"Contrôler des indicateurs de performance, analyser et corriger des écarts",S,6
+competence,121870,Contrôler la conformité des installations,E,1
+competence,499873,Contrôler la conformité des pratiques IT avec les normes légales,E,1
+competence,499873,Contrôler la conformité des pratiques IT avec les normes légales,S,1
+competence,300313,Contrôler la réalisation et les coûts d'une prestation,S,1
+competence,109906,"Contrôler le fonctionnement des équipements, des systèmes et vecteurs d'information",E,1
+competence,109906,"Contrôler le fonctionnement des équipements, des systèmes et vecteurs d'information",S,7
+competence,404185,Convaincre en argumentant avec un ou plusieurs interlocuteurs,S,2
+competence,402105,Coordonner l'intervention d'équipes de spécialistes,E,1
+competence,402105,Coordonner l'intervention d'équipes de spécialistes,S,1
+competence,499872,Coordonner les équipes techniques pour des projets IT,E,2
+competence,499872,Coordonner les équipes techniques pour des projets IT,S,1
+competence,300077,"Créer, élaborer et identifier des concepts innovants",E,1
+competence,,Cybersécurité,E,1
+competence,404121,Data engineer,S,2
+competence,,"Debian, Redhat, Ubuntu, Centos, Oracle Linux",E,1
+competence,480844,Diagnostic de pannes informatiques,E,1
+competence,480844,Diagnostic de pannes informatiques,S,4
+competence,,Diagnostic dysfonctionnements matériels / logiciel,E,1
+competence,484964,Diagnostiquer des dysfonctionnements sur des installations de réseau,S,1
+competence,109971,Diagnostiquer la nature et l'origine des incidents et mettre en oeuvre les mesures correctives,E,13
+competence,109971,Diagnostiquer la nature et l'origine des incidents et mettre en oeuvre les mesures correctives,S,64
+competence,,DOCKER,S,1
+competence,484926,Documenter les procédures techniques,S,2
+competence,400480,Documenter les procédures techniques et configurations,S,2
+competence,484402,Documenter les procédures techniques pour les utilisateurs,E,2
+competence,484402,Documenter les procédures techniques pour les utilisateurs,S,3
+competence,,dollar Universe,E,1
+competence,491029,DUT informatique,S,2
+competence,115538,"Définir (conditionnement, logistique, ...) ou monter des équipements, des systèmes et des vecteurs d'information",S,2
+competence,400078,Définir et hiérarchiser les priorités en fonction des objectifs fixés,E,2
+competence,400078,Définir et hiérarchiser les priorités en fonction des objectifs fixés,S,3
+competence,109797,Définir la stratégie des systèmes d'informations,E,3
+competence,109797,Définir la stratégie des systèmes d'informations,S,9
+competence,117691,Définir les solutions de stockage et de structuration des données,S,1
+competence,,Dépannage des matériels ,S,1
+competence,,déploiement de machines et applications ,S,1
+competence,116349,Déploiement de services cloud (cloud computing),S,1
+competence,300202,"Déployer, intégrer un logiciel, un système d'informations, une application",E,1
+competence,300202,"Déployer, intégrer un logiciel, un système d'informations, une application",S,5
+competence,300242,Déterminer des mesures correctives,S,1
+competence,120271,Déterminer les causes de dysfonctionnements,E,1
+competence,120271,Déterminer les causes de dysfonctionnements,S,7
+competence,121175,"Déterminer les implantations de relais, pylônes et câbles",S,2
+competence,120287,Développer des automatisations de procédure,E,1
+competence,120287,Développer des automatisations de procédure,S,1
+competence,486020,Développer des scripts pour automatiser les opérations,S,2
+competence,484435,Développer des stratégies de mitigation des risques,S,1
+competence,503742,Développer des stratégies pour l'intégration des systèmes,S,2
+competence,300199,"Développer un logiciel, un système d'informations, une application",S,1
+competence,,Développer une application avec base de données,E,1
+competence,113317,Développer une application en lien avec une base de données,E,4
+competence,113317,Développer une application en lien avec une base de données,S,9
+competence,109818,Elaborer des solutions techniques et fonctionnelles,S,2
+competence,400298,Elaborer et mettre en oeuvre un plan de tests,S,1
+competence,404223,Elaborer et suivre des tableaux de bord des incidents sécurité,S,1
+competence,300083,Elaborer une stratégie de résolution de problèmes,E,1
+competence,300083,Elaborer une stratégie de résolution de problèmes,S,2
+competence,499878,Encourager la formation continue des équipes IT,E,2
+competence,120209,Enrichir une base de données,S,1
+competence,,esprit d'analyse,S,1
+competence,484930,Etablir des rapports de performance,S,1
+competence,490266,Etre en capacité de travailler en mode projets,E,1
+competence,490266,Etre en capacité de travailler en mode projets,S,3
+competence,121174,Etudier des terrains potentiels,S,2
+competence,300445,Evaluer et développer les compétences de ses collaborateurs,E,2
+competence,300495,Evaluer le résultat de ses actions,S,7
+competence,499875,Evaluer les nouveaux outils et technologies pour l'entreprise,E,1
+competence,486018,Evaluer les nouvelles technologies pour l'amélioration du SI,E,1
+competence,486018,Evaluer les nouvelles technologies pour l'amélioration du SI,S,1
+competence,484927,Evaluer les nouvelles technologies réseau,S,1
+competence,486023,Evaluer les risques liés aux nouvelles applications,S,2
+competence,400454,Evaluer les risques SIC (système information et communication),S,1
+competence,300149,"Evaluer, prévenir, et gérer les risques et la sécurité",E,2
+competence,,Excel avancé,S,1
+competence,,"Excel, VBA, PHP, Javascript, Ajax, SQL, HQL.",E,1
+competence,,Excellentes capacités rédactionnelles,E,1
+competence,491031,Expert en infrastructures de réseaux et en services associés (MS),S,1
+competence,300449,Expliquer et faire respecter les règles et procédures,E,1
+competence,300449,Expliquer et faire respecter les règles et procédures,S,3
+competence,,Expérience d'au moins 2 ans de paramétrage et test,E,1
+competence,,expérience dans le domaine de la santé,E,1
+competence,499876,Faciliter la communication entre les départements IT et autres,E,1
+competence,400408,Faciliter les projets et transformations,E,1
+competence,400407,Faire preuve de pédagogie pour faciliter la compréhension,S,1
+competence,109885,Formalisation de processus de gestion,S,1
+competence,480853,Formation des utilisateurs sur les outils informatiques,S,2
+competence,116218,Former aux technologies de l'information et de la communication,S,1
+competence,484475,Former les utilisateurs aux nouvelles technologies,S,3
+competence,,forumchasse38,S,1
+competence,,Free RPG,E,1
+competence,,"Front-end : Angular, React.js",E,1
+competence,400334,"Garantir le bon fonctionnement, la disponibilité et la performance des éléments de réseaux ou logiciels placés sous sa responsabilité",S,1
+competence,102216,Gestion budgétaire,S,9
+competence,,Gestion de bases de données NoSQL,E,1
+competence,109882,Gestion de bases de données NoSQL,E,2
+competence,109882,Gestion de bases de données NoSQL,S,2
+competence,119313,Gestion de crise,E,1
+competence,119313,Gestion de crise,S,1
+competence,479810,Gestion de la capacité réseau,S,1
+competence,109977,Gestion de la maintenance,E,1
+competence,477438,Gestion de projets informatiques,S,1
+competence,478622,Gestion des accès utilisateurs,E,1
+competence,478622,Gestion des accès utilisateurs,S,4
+competence,123515,Gestion des incidents,E,1
+competence,,Gestion des priorités et sens de la planification,E,1
+competence,479269,Gestion des risques informatiques,E,1
+competence,495442,Gestion des sauvegardes et des restaurations,S,3
+competence,495445,Gestion des services informatiques,E,1
+competence,,Git,E,1
+competence,,GITLAB,S,1
+competence,,GOOGLE CLOUD PLATFORM,S,1
+competence,,GraphQL,S,1
+competence,300611,Gérer des données massives,S,1
+competence,400184,Gérer et déployer des logiciels à distance,S,3
+competence,404167,Gérer et maitriser des bases de données (SQL/NoSQL),E,1
+competence,404167,Gérer et maitriser des bases de données (SQL/NoSQL),S,2
+competence,115801,Gérer la sécurité informatique,S,1
+competence,115552,Gérer les droits d'accès des utilisateurs,E,7
+competence,115552,Gérer les droits d'accès des utilisateurs,S,13
+competence,300615,Gérer les risques de cybersécurité,S,1
+competence,484119,Gérer les versions de logiciels et leurs mises à jour,E,1
+competence,484119,Gérer les versions de logiciels et leurs mises à jour,S,3
+competence,113831,Gérer un parc informatique,E,1
+competence,113831,Gérer un parc informatique,S,7
+competence,300203,Gérer une base de données numériques,S,1
+competence,,hardware PC ,S,1
+competence,109918,Identifier et interpréter les données et caractéristiques géographiques et analyser les résultats,E,1
+competence,109918,Identifier et interpréter les données et caractéristiques géographiques et analyser les résultats,S,12
+competence,300315,"Identifier et sélectionner des fournisseurs, sous-traitants, prestataires",S,1
+competence,503744,Identifier les opportunités d'automatisation des processus,S,1
+competence,300496,Identifier ses axes de progrès,E,1
+competence,300496,Identifier ses axes de progrès,S,1
+competence,486412,Implémenter des mesures de sécurité informatique,E,1
+competence,,IMX,E,1
+competence,,Informatique : C ; C++; Python ; Linux,S,1
+competence,,Informatique Excel/Word,E,1
+competence,,infrastructure : dhcp dns Active Directory Intune ,S,1
+competence,,Infrastructure cloud,E,1
+competence,491245,Ingénieur diplômé de l'institut d'ingénierie informatique de Limoges,S,1
+competence,491242,Ingénieur diplômé de l'école nationale supérieure d'informatique pour l'industrie et l'entreprise spécialité informatique,S,1
+competence,491243,"Ingénieur diplômé de l'école supérieure d'informatique, électronique, automatique",S,1
+competence,514503,Ingénieur diplômé du CESI spécialité informatique,S,1
+competence,495658,Installation de composants matériels,S,2
+competence,109973,"Installer et intégrer le matériel (station, équipement réseau, périphériques, ...) dans l'environnement de production et configurer les ressources logistiques et physiques",E,10
+competence,109973,"Installer et intégrer le matériel (station, équipement réseau, périphériques, ...) dans l'environnement de production et configurer les ressources logistiques et physiques",S,66
+competence,120259,Installer un équipement informatique,E,3
+competence,120259,Installer un équipement informatique,S,8
+competence,400759,Intégrer des outils IA/Data Science,S,1
+competence,,Java,E,1
+competence,109870,Java,E,1
+competence,109870,Java,S,2
+competence,,JavaScript,E,1
+competence,,Jira,E,1
+competence,,KUBERNETES,S,1
+competence,,"Kubernetes, Docker, LXC",E,1
+competence,,"langage C#, ANGULAR ",E,1
+competence,,langage informatique et SQL,S,1
+competence,,Langage informatique Java,E,1
+competence,,Langage informatique SQL,E,1
+competence,,Langage informatique TypeScript / Angular,E,1
+competence,102732,Langages de programmation informatique,E,6
+competence,491032,Licence pro mention métiers de l'informatique : administration et sécurité des systèmes et des réseaux,S,1
+competence,491512,Licence pro mention métiers de l'informatique : applications web,S,1
+competence,404136,"Licence pro mention métiers de l'informatique : conception, développement et test de logiciels",S,2
+competence,491246,Licence pro mention métiers de l'informatique : conduite de projets,S,1
+competence,,Linux,E,1
+competence,,Linux,S,3
+competence,,LINUX,S,1
+competence,,Logiciel Hastus,S,1
+competence,116765,Maintenance de matériel informatique,E,2
+competence,116765,Maintenance de matériel informatique,S,3
+competence,,Maintenir le matériel informatique,E,1
+competence,485121,Maintenir à jour la documentation technique et les manuels d'utilisation,E,1
+competence,485121,Maintenir à jour la documentation technique et les manuels d'utilisation,S,4
+competence,491513,Manager de projets informatiques,S,2
+competence,491247,Master mention informatique,E,1
+competence,491247,Master mention informatique,S,3
+competence,,Maîtrise bases de données relationnelles et NoSQL,S,1
+competence,,Maîtrise de Linux ou macOS appréciés,S,1
+competence,,maîtrise de Power BI,S,1
+competence,,Maîtrise des systèmes d’exploitation Windows 10/11,E,1
+competence,,Maîtrise des systèmes Windows ,E,1
+competence,,Maîtrise des technologies des humanités numériques,E,1
+competence,,Maîtrise des technologies du traitement des donnée,E,1
+competence,,Maîtrise des technologies du web,E,1
+competence,,Maîtrise Excel,E,1
+competence,300001,Mettre en oeuvre les actions de transformation nécessaires aux changements,S,2
+competence,499879,Mettre en place des indicateurs de performance IT,E,1
+competence,499879,Mettre en place des indicateurs de performance IT,S,1
+competence,300312,Mettre en place des solutions d'amélioration de la performance,S,1
+competence,501946,Mettre en place des solutions de sauvegarde et de récupération des données,S,6
+competence,,Microsoft 365,E,1
+competence,,Microstation,S,1
+competence,496187,Mise en place de politiques de sécurité informatique,S,1
+competence,101397,Modélisation et simulation,E,2
+competence,101397,Modélisation et simulation,S,20
+competence,109779,Modélisation informatique,E,1
+competence,120323,Modéliser une base de données,E,1
+competence,120323,Modéliser une base de données,S,1
+competence,,Méthodologie Agile et SCRUM,S,1
+competence,109978,Normes et standards d'exploitation,S,1
+competence,,NoSQL,E,1
+competence,480577,Optimisation des performances des serveurs,S,1
+competence,486790,Optimiser l'utilisation des ressources informatiques,E,1
+competence,486790,Optimiser l'utilisation des ressources informatiques,S,3
+competence,300398,Optimiser la performance de l'organisation,S,1
+competence,483611,Optimiser les flux de données,S,1
+competence,484121,Optimiser les performances des systèmes informatiques,S,2
+competence,400192,Optimiser les processus de qualité pour assurer la fiabilité des logiciels,E,1
+competence,400192,Optimiser les processus de qualité pour assurer la fiabilité des logiciels,S,2
+competence,,Oracle,S,2
+competence,,Organisation du support,E,1
+competence,,Pack office,E,1
+competence,,pack office,E,1
+competence,400568,Paramétrer un logiciel métier et l'interfacer à d'autres applicatifs,E,1
+competence,400568,Paramétrer un logiciel métier et l'interfacer à d'autres applicatifs,S,1
+competence,300198,"Paramétrer un logiciel, un outil, un système numérique",E,1
+competence,300198,"Paramétrer un logiciel, un outil, un système numérique",S,2
+competence,,php,E,1
+competence,,Piloter des projets (diversité d’acteur recherche),E,1
+competence,400478,Piloter des évolutions ou des paramétrages à apporter aux composants,S,1
+competence,300641,Piloter les fonctionnalités des équipements et systèmes de sécurité informatique,E,1
+competence,300641,Piloter les fonctionnalités des équipements et systèmes de sécurité informatique,S,2
+competence,122329,Planifier des interventions de maintenance,S,1
+competence,502633,Planifier les mises à jour des systèmes d'information,S,1
+competence,501949,Planifier les mises à jour systèmes sans interruption de service,S,4
+competence,,PLM,S,3
+competence,,Politique nationale science ouverte,E,1
+competence,,POLYVALENCE ,S,1
+competence,,PostgreSQL,S,1
+competence,,PowerBI,E,1
+competence,,Powershell,E,1
+competence,120340,Procéder aux phases de tests et de recettes des applications développées,S,1
+competence,300080,"Procéder à des tests, expérimentations",S,1
+competence,109801,Procédures qualité et sécurité des systèmes d'information et de télécoms,E,1
+competence,109801,Procédures qualité et sécurité des systèmes d'information et de télécoms,S,1
+competence,,Progiciel,E,1
+competence,121126,Progiciels de gestion intégrée d'entreprise (ERP),E,1
+competence,121126,Progiciels de gestion intégrée d'entreprise (ERP),S,1
+competence,120803,Programmation logicielle,E,2
+competence,300418,"Promouvoir une proposition, un projet",S,1
+competence,503735,Proposer des améliorations pour les systèmes existants,S,2
+competence,124814,Proposer des améliorations techniques continues,E,3
+competence,400145,Proposer des pistes d'amélioration des solutions,E,4
+competence,400145,Proposer des pistes d'amélioration des solutions,S,7
+competence,124908,Protection des données numériques,E,2
+competence,124908,Protection des données numériques,S,2
+competence,106767,Protocoles et normes télécoms,S,1
+competence,300469,"Préparer et animer une réunion, un groupe de travail, un atelier",E,2
+competence,300469,"Préparer et animer une réunion, un groupe de travail, un atelier",S,6
+competence,120325,Présenter les évolutions du système d'information au commanditaire,E,1
+competence,120325,Présenter les évolutions du système d'information au commanditaire,S,1
+competence,,PYTHON,E,1
+competence,,Python,E,2
+competence,,qualité de service,E,1
+competence,,Qualités organisationnelles et relationnelles,E,1
+competence,,qualités relationnelles,S,1
+competence,,"Qualités relationnelles, diplomatie",E,1
+competence,300220,"Raccorder, gérer un réseau technique",S,1
+competence,120326,Recenser les besoins du commanditaire,S,2
+competence,300366,Recueillir et analyser les besoins client,E,3
+competence,300366,Recueillir et analyser les besoins client,S,16
+competence,,RedHat,E,1
+competence,,RELATIONNEL,E,1
+competence,300462,Rendre compte de son activité,S,1
+competence,482846,Renforcer la collaboration interdépartementale,E,2
+competence,,Respect des procédures,E,1
+competence,,respect strict des procédures,S,1
+competence,300450,Respecter la confidentialité des informations,S,1
+competence,486495,Respecter les normes de sécurité informatique dans le développement,E,1
+competence,486495,Respecter les normes de sécurité informatique dans le développement,S,3
+competence,109920,Restituer et mettre en forme les données géographiques pour l'édition cartographique,E,1
+competence,109920,Restituer et mettre en forme les données géographiques pour l'édition cartographique,S,12
+competence,,Rigueur / Respect des consignes,E,1
+competence,,"rigueur, fiabilité ",S,1
+competence,119308,Règlement Général européen sur la Protection des Données (RGPD),E,2
+competence,119308,Règlement Général européen sur la Protection des Données (RGPD),S,2
+competence,119528,Règles d'installation informatiques,E,2
+competence,119528,Règles d'installation informatiques,S,3
+competence,106844,Règles de sécurité Informatique et Télécoms,E,2
+competence,106844,Règles de sécurité Informatique et Télécoms,S,5
+competence,,"réactivité, sens du service et pédagogie",S,1
+competence,403306,Réagir face à l'imprévu et être force de proposition en cas de dysfonctionnement,E,1
+competence,403306,Réagir face à l'imprévu et être force de proposition en cas de dysfonctionnement,S,3
+competence,113854,Réaliser des études d'organisation et d'évolution de systèmes d'information,E,1
+competence,113854,Réaliser des études d'organisation et d'évolution de systèmes d'information,S,3
+competence,113815,Réaliser des études d'urbanisme des systèmes d'information de l'entreprise,S,1
+competence,126535,Réaliser des études et développements informatiques,E,7
+competence,126535,Réaliser des études et développements informatiques,S,2
+competence,102175,Réaliser la maintenance de premier niveau,S,1
+competence,120451,Réaliser la mise en production de solutions logicielles dans un environnement d'exploitation,E,2
+competence,120451,Réaliser la mise en production de solutions logicielles dans un environnement d'exploitation,S,3
+competence,109916,Réaliser les relevés terrain et collecter des données alphanumériques et graphiques,S,1
+competence,300246,Réaliser un audit technique,E,1
+competence,300246,Réaliser un audit technique,S,3
+competence,480875,Rédaction technique informatique,S,5
+competence,300664,Rédiger des documents d'ingénierie (rédaction des spécifications fonctionnelles et livrables techniques des solutions),E,2
+competence,300664,Rédiger des documents d'ingénierie (rédaction des spécifications fonctionnelles et livrables techniques des solutions),S,5
+competence,400447,Rédiger des spécifications techniques des terminaux en prenant en compte les dimensions techniques et financières ainsi que la stratégie industrielle de l'opérateur,S,1
+competence,404327,"Rédiger l'ensemble des documents d'un référentiel (politiques, procédures, normes...)",S,1
+competence,123967,Rédiger le contenu d'un support de communication,E,1
+competence,123967,Rédiger le contenu d'un support de communication,S,2
+competence,400449,"Rédiger le document d'ingénierie générale pour chaque élément de réseau à implémenter (fonctionnalités, protocoles utilisés, règles de dimensionnement et de mise en oeuvre)",S,1
+competence,400402,"Rédiger les dossiers technico-économiques de déploiement et de réaménagement des équipements de réseau et PFS (plateformes de services), formaliser les besoins de réaménagements",S,1
+competence,300188,"Rédiger un cahier des charges, des spécifications techniques",E,1
+competence,300188,"Rédiger un cahier des charges, des spécifications techniques",S,21
+competence,,réseaux : TCP IP adressage gestion des flux,S,1
+competence,118448,Réseaux de télécommunication,E,1
+competence,118448,Réseaux de télécommunication,S,2
+competence,,Réseaux IMS et SS7,S,1
+competence,109814,Réseaux informatiques et télécoms,S,4
+competence,501947,Résoudre les problèmes techniques de niveau avancé,S,6
+competence,,SAP,E,1
+competence,,Sap,E,1
+competence,,Savoir trouver l'information dans le monde SAP,E,1
+competence,,Scripting ,E,1
+competence,,scripting Bash ou PowerShell apprécié,S,1
+competence,,scrum,E,1
+competence,,Sens des responsabilités,E,1
+competence,,"Sens innovation, capacité décision, priorisation",E,1
+competence,,Sens relationnel,E,1
+competence,,SERVICE CLIENTS,S,1
+competence,,Shell,E,1
+competence,,Spring Boot,E,1
+competence,,SQL,E,6
+competence,,SQL,S,2
+competence,,SQL ,S,1
+competence,,Structuration enseignement supérieur et recherche,E,1
+competence,300458,"Structurer, synthétiser des informations",E,2
+competence,300458,"Structurer, synthétiser des informations",S,5
+competence,115528,"Suivre et négocier l'implantation d'infrastructures de réseaux télécoms (pylônes, antennes, câbles, ...)",E,1
+competence,126037,Suivre les évolutions réglementaires,S,1
+competence,113837,Suivre les évolutions technologiques des systèmes d'information et de télécommunications,E,1
+competence,113837,Suivre les évolutions technologiques des systèmes d'information et de télécommunications,S,1
+competence,113309,Superviser et organiser les travaux d'exploitation/production informatique,S,1
+competence,,Superviser PRA,E,1
+competence,113330,"Superviser, coordonner les réalisations ou développements informatiques (collaborateurs, sous-traitants)",S,2
+competence,481164,Surveillance de la performance des systèmes,S,1
+competence,121841,"Surveillance des systèmes de sécurité (pare-feu, VPN, systèmes de détection d'intrusion)",E,3
+competence,484122,Surveiller la sécurité des systèmes et réseaux,S,1
+competence,109979,Surveiller le fonctionnement d'applicatifs et logiciels,E,1
+competence,109979,Surveiller le fonctionnement d'applicatifs et logiciels,S,4
+competence,109983,Surveiller les systèmes de réseau pour garantir leur fonctionnement optimal,E,1
+competence,109983,Surveiller les systèmes de réseau pour garantir leur fonctionnement optimal,S,4
+competence,403361,Surveiller les tendances du marché digital,S,1
+competence,,symfony,E,1
+competence,120743,Système de Gestion de Bases de Données (SGBD),E,1
+competence,120298,"Système réseau (LAN, MAN, WAN)",E,3
+competence,,"Système réseau (LAN, MAN, WAN) ",E,1
+competence,109854,Systèmes d'exploitation informatique,E,2
+competence,109854,Systèmes d'exploitation informatique,S,3
+competence,116757,Systèmes d'information,S,1
+competence,109791,Systèmes d'information de gestion,S,4
+competence,477660,Sécurité des systèmes d'information,E,1
+competence,477660,Sécurité des systèmes d'information,S,4
+competence,120257,Sélectionner les équipements informatiques,S,2
+competence,115531,"Sélectionner, assembler et intégrer des composants informatiques (progiciels, bases de données, développements spécifiques, ...)",S,2
+competence,109917,"Sélectionner, traiter et réaliser l'analyse spatiale de données géographiques",E,1
+competence,109917,"Sélectionner, traiter et réaliser l'analyse spatiale de données géographiques",S,12
+competence,100541,"Techniques de communication orales, écrites et numériques",E,1
+competence,100541,"Techniques de communication orales, écrites et numériques",S,7
+competence,100090,Techniques pédagogiques,E,1
+competence,100090,Techniques pédagogiques,S,6
+competence,103562,Technologie des fibres optiques,S,1
+competence,109803,Technologies informatiques,S,1
+competence,119614,Technologies radiofréquences,E,1
+competence,,Technologies réseaux et des architectures PC,E,1
+competence,300679,"Tester un logiciel, un système d'informations, une application",E,1
+competence,300679,"Tester un logiciel, un système d'informations, une application",S,12
+competence,,Testeur de Logiciel Certifié ISTQB Niveau Fondatio,E,1
+competence,,Traitement des incidents,S,1
+competence,300682,Travailler en réseau et coopérer avec des profils métiers diversifiés,S,1
+competence,,Très bonne maîtrise des outils bureautiques (Excel,E,1
+competence,,Très secret Defense,E,1
+competence,120255,Urbanisation des systèmes d'information,S,2
+competence,119407,Utilisation de logiciels de cartographie,S,1
+competence,101312,Utilisation de logiciels statistiques,S,1
+competence,,"Utilisation de Talend, Airflow ou DataStage",S,1
+competence,,Utilisation de Veeam Backup & Replication,E,1
+competence,,Utilisation des outils de gestion de parc,E,1
+competence,,"Utilisation du pack office (Word, Excel, Outlook)",E,1
+competence,404316,Utiliser l'anglais en contexte professionnel,E,3
+competence,404316,Utiliser l'anglais en contexte professionnel,S,5
+competence,113799,VB.NET,E,1
+competence,,VueJS,E,1
+competence,121931,Vérifier la conformité d'une réalisation avec un cahier des charges,E,1
+competence,121931,Vérifier la conformité d'une réalisation avec un cahier des charges,S,2
+competence,,échange EDI,E,1
+formation,,Aucune formation scolaire,exigence=S,1
+formation,,Bac ou équivalent,exigence=S,3
+formation,,Bac ou équivalent,exigence=E,5
+formation,12225,Bac ou équivalent,Topographie | exigence=S,1
+formation,22892,Bac ou équivalent,Fibre optique | exigence=S,1
+formation,24072,Bac ou équivalent,Électrotechnique mise à niveau | exigence=S,1
+formation,24097,Bac ou équivalent,Haute tension | exigence=S,1
+formation,24231,Bac ou équivalent,Réseau informatique | exigence=S,3
+formation,24354,Bac ou équivalent,Électronique | exigence=S,1
+formation,31051,Bac ou équivalent,Maintenance assistance informatique | exigence=S,1
+formation,31054,Bac ou équivalent,Informatique - Systèmes d'information et numérique | exigence=S,1
+formation,,Bac+2 ou équivalents,exigence=S,13
+formation,,Bac+2 ou équivalents,exigence=E,21
+formation,24147,Bac+2 ou équivalents,Énergie renouvelable | exigence=S,1
+formation,24220,Bac+2 ou équivalents,Gestion réseau informatique | exigence=E,3
+formation,24220,Bac+2 ou équivalents,Gestion réseau informatique | exigence=S,1
+formation,24231,Bac+2 ou équivalents,Réseau informatique | exigence=E,9
+formation,24231,Bac+2 ou équivalents,Réseau informatique | exigence=S,2
+formation,24252,Bac+2 ou équivalents,Réseau télécom | exigence=E,1
+formation,30854,Bac+2 ou équivalents,Langages informatiques | exigence=E,2
+formation,31026,Bac+2 ou équivalents,Data science | exigence=E,1
+formation,31032,Bac+2 ou équivalents,Système exploitation informatique | exigence=E,1
+formation,31036,Bac+2 ou équivalents,Administration base de données | exigence=S,1
+formation,31051,Bac+2 ou équivalents,Maintenance assistance informatique | exigence=E,1
+formation,31054,Bac+2 ou équivalents,Informatique - Systèmes d'information et numérique | exigence=E,5
+formation,31054,Bac+2 ou équivalents,Informatique - Systèmes d'information et numérique | exigence=S,1
+formation,31067,Bac+2 ou équivalents,Développement informatique | exigence=E,1
+formation,31067,Bac+2 ou équivalents,Développement informatique | exigence=S,2
+formation,31081,Bac+2 ou équivalents,Gestion parc informatique | exigence=S,1
+formation,31081,Bac+2 ou équivalents,Gestion parc informatique | exigence=E,1
+formation,31084,Bac+2 ou équivalents,Informatique de gestion | exigence=E,1
+formation,31093,Bac+2 ou équivalents,Assistance à maîtrise ouvrage informatique | exigence=S,2
+formation,32626,Bac+2 ou équivalents,Analyse financière | exigence=S,1
+formation,32667,Bac+2 ou équivalents,Comptabilité générale | exigence=E,1
+formation,35054,Bac+2 ou équivalents,Secrétariat assistanat | exigence=E,1
+formation,46340,Bac+2 ou équivalents,Communication événementielle | exigence=S,1
+formation,70654,Bac+2 ou équivalents,Logiciel gestion comptable commerciale | exigence=E,1
+formation,72102,Bac+2 ou équivalents,Logiciel Internet Information Services | exigence=S,1
+formation,,"Bac+3, Bac+4 ou équivalents",exigence=E,21
+formation,,"Bac+3, Bac+4 ou équivalents",exigence=S,12
+formation,11036,"Bac+3, Bac+4 ou équivalents",Statistique | exigence=S,1
+formation,14256,"Bac+3, Bac+4 ou équivalents",Sciences sociales | exigence=S,1
+formation,22871,"Bac+3, Bac+4 ou équivalents",Matériau composite | exigence=E,1
+formation,24220,"Bac+3, Bac+4 ou équivalents",Gestion réseau informatique | exigence=S,2
+formation,24220,"Bac+3, Bac+4 ou équivalents",Gestion réseau informatique | exigence=E,2
+formation,24231,"Bac+3, Bac+4 ou équivalents",Réseau informatique | exigence=E,4
+formation,24231,"Bac+3, Bac+4 ou équivalents",Réseau informatique | exigence=S,2
+formation,24426,"Bac+3, Bac+4 ou équivalents",Informatique industrielle | exigence=S,2
+formation,30854,"Bac+3, Bac+4 ou équivalents",Langages informatiques | exigence=E,1
+formation,31006,"Bac+3, Bac+4 ou équivalents",Sécurité informatique | exigence=S,1
+formation,31009,"Bac+3, Bac+4 ou équivalents",Architecture système information | exigence=S,2
+formation,31026,"Bac+3, Bac+4 ou équivalents",Data science | exigence=E,1
+formation,31032,"Bac+3, Bac+4 ou équivalents",Système exploitation informatique | exigence=E,1
+formation,31032,"Bac+3, Bac+4 ou équivalents",Système exploitation informatique | exigence=S,1
+formation,31045,"Bac+3, Bac+4 ou équivalents",Cybersécurité | exigence=E,1
+formation,31054,"Bac+3, Bac+4 ou équivalents",Informatique - Systèmes d'information et numérique | exigence=E,1
+formation,31054,"Bac+3, Bac+4 ou équivalents",Informatique - Systèmes d'information et numérique | exigence=S,3
+formation,31067,"Bac+3, Bac+4 ou équivalents",Développement informatique | exigence=E,1
+formation,31067,"Bac+3, Bac+4 ou équivalents",Développement informatique | exigence=S,1
+formation,31082,"Bac+3, Bac+4 ou équivalents",Intégration informatique | exigence=E,1
+formation,31084,"Bac+3, Bac+4 ou équivalents",Informatique de gestion | exigence=S,2
+formation,31093,"Bac+3, Bac+4 ou équivalents",Assistance à maîtrise ouvrage informatique | exigence=S,1
+formation,31094,"Bac+3, Bac+4 ou équivalents",Gestion projet informatique | exigence=S,3
+formation,33054,"Bac+3, Bac+4 ou équivalents",Gestion ressources humaines | exigence=E,1
+formation,46340,"Bac+3, Bac+4 ou équivalents",Communication événementielle | exigence=S,1
+formation,,Bac+5 et plus ou équivalents,exigence=S,26
+formation,,Bac+5 et plus ou équivalents,exigence=E,14
+formation,24220,Bac+5 et plus ou équivalents,Gestion réseau informatique | exigence=E,1
+formation,24231,Bac+5 et plus ou équivalents,Réseau informatique | exigence=E,3
+formation,24254,Bac+5 et plus ou équivalents,Télécommunication | exigence=E,1
+formation,24426,Bac+5 et plus ou équivalents,Informatique industrielle | exigence=E,1
+formation,30854,Bac+5 et plus ou équivalents,Langages informatiques | exigence=S,1
+formation,31006,Bac+5 et plus ou équivalents,Sécurité informatique | exigence=E,2
+formation,31009,Bac+5 et plus ou équivalents,Architecture système information | exigence=E,1
+formation,31032,Bac+5 et plus ou équivalents,Système exploitation informatique | exigence=E,1
+formation,31045,Bac+5 et plus ou équivalents,Cybersécurité | exigence=E,1
+formation,31054,Bac+5 et plus ou équivalents,Informatique - Systèmes d'information et numérique | exigence=S,1
+formation,31054,Bac+5 et plus ou équivalents,Informatique - Systèmes d'information et numérique | exigence=E,5
+formation,31067,Bac+5 et plus ou équivalents,Développement informatique | exigence=S,2
+formation,31067,Bac+5 et plus ou équivalents,Développement informatique | exigence=E,4
+formation,31082,Bac+5 et plus ou équivalents,Intégration informatique | exigence=E,1
+formation,31084,Bac+5 et plus ou équivalents,Informatique de gestion | exigence=S,1
+formation,31084,Bac+5 et plus ou équivalents,Informatique de gestion | exigence=E,3
+formation,31090,Bac+5 et plus ou équivalents,Développement web | exigence=E,1
+formation,32110,Bac+5 et plus ou équivalents,Management opérationnel | exigence=E,1
+formation,34554,Bac+5 et plus ou équivalents,Commerce | exigence=S,1
+formation,34554,Bac+5 et plus ou équivalents,Commerce | exigence=E,1
+formation,43435,Bac+5 et plus ou équivalents,Encadrement santé | exigence=S,1
+formation,44557,Bac+5 et plus ou équivalents,Ingénierie formation | exigence=E,1
+formation,,"CAP, BEP et équivalents",exigence=S,2
+formation,22892,"CAP, BEP et équivalents",Fibre optique | exigence=E,1
+langue,,Allemand,exigence=S,2
+langue,,Anglais,exigence=E,73
+langue,,Anglais,exigence=S,44
+langue,,Arabe,exigence=E,1
+langue,,Arabe,exigence=S,1
+langue,,Espagnol,exigence=E,1
+langue,,Français,exigence=E,26
+langue,,Français,exigence=S,13
+langue,,Géorgien,exigence=S,1
+langue,,Russe,exigence=S,1
+experience,E,0 An(s),,6
+experience,E,1 An(s),,322
+experience,S,1 An(s),,7
+experience,E,1 An(s) - en structure hospitaliere,,1
+experience,E,1 An(s) - expérience en gestion de systèmes ,,1
+experience,E,1 An(s) - poste similaire,,1
+experience,E,1 An(s) - poste similaire ou exp perso,,1
+experience,E,1 An(s) - sur poste similaire,,1
+experience,E,1 Mois,,1
+experience,E,10 An(s),,23
+experience,E,10 An(s) - voir descriptif de l'offre,,1
+experience,E,10 Mois,,2
+experience,E,11 An(s),,1
+experience,E,12 An(s),,4
+experience,E,12 Mois,,2
+experience,E,15 An(s),,4
+experience,E,18 Mois,,2
+experience,E,2 An(s),,726
+experience,S,2 An(s),,9
+experience,E,2 An(s) - - Expérience 2 à 7 ans ,,1
+experience,E,2 An(s) - Développement et Gestion de données,,1
+experience,E,2 An(s) - En développement,,1
+experience,E,2 An(s) - expertise module SAP,,1
+experience,E,2 An(s) - Gestion réseau informatique ,,1
+experience,E,2 An(s) - Même domaine ,,1
+experience,E,2 An(s) - même poste,,1
+experience,E,2 An(s) - ou stage significatif,,1
+experience,E,2 An(s) - poste similaire,,1
+experience,E,2 An(s) - secteur industrie,,1
+experience,E,2 An(s) - sur poste similaire,,1
+experience,E,2 Mois,,2
+experience,E,20 An(s),,1
+experience,E,24 Mois,,15
+experience,E,3 An(s),,517
+experience,E,3 An(s) - dans un poste similaire,,1
+experience,E,3 An(s) - en gestion de projets,,1
+experience,E,3 An(s) - même poste,,3
+experience,E,3 An(s) - SUR LE MEME TYPE DE POSTE,,1
+experience,E,3 An(s) - sur un poste similaire,,1
+experience,E,3 An(s) - systèmes de sureté,,1
+experience,E,3 An(s) - à 10 ans,,1
+experience,E,3 Mois,,1
+experience,E,36 Mois,,3
+experience,E,4 An(s),,29
+experience,E,4 An(s) - sur un poste similaire,,1
+experience,E,4 An(s) - système Java et cybersécurité,,1
+experience,E,4 Mois,,2
+experience,E,48 Mois,,6
+experience,E,48 Mois - Sur même type de poste,,1
+experience,E,5 An(s),,351
+experience,E,5 An(s) - en qualité de problem manager,,1
+experience,E,5 An(s) - si ingénieur/10 si tech expérimenté,,1
+experience,E,5 An(s) - sur poste similaire,,1
+experience,E,6 An(s),,96
+experience,E,6 Mois,,10
+experience,E,7 An(s),,26
+experience,E,8 An(s),,13
+experience,S,8 An(s),,1
+experience,E,8 Mois,,1
+experience,D,Débutant accepté,,1514
+experience,D,Débutant accepté - 1ère expérience très appréciée,,1
+experience,E,Expérience exigée,,494
+experience,E,Expérience exigée de 2 An(s),,3
+experience,E,Expérience exigée de 3 An(s),,3
+experience,E,Expérience exigée de 5 An(s),,2
+experience,S,Expérience souhaitée,,807
+qualification,8,Agent de maîtrise,,120
+qualification,9,Cadre,,607
+qualification,5,Employé non qualifié,,27
+qualification,6,Employé qualifié,,166
+qualification,1,Manœuvre,,6
+qualification,3,"Ouvrier qualifié (P1,P2)",,5
+qualification,4,"Ouvrier qualifié (P3,P4,OHQ)",,5
+qualification,2,Ouvrier spécialisé,,9
+qualification,7,Technicien,,283
+secteur_activite,01,Activités de soutien aux cultures,,1
+secteur_activite,01,Activités de soutien à la production animale,,1
+secteur_activite,01,"Culture de céréales (à l'exception du riz), de légumineuses et de graines oléagineuses",,1
+secteur_activite,01,Culture et élevage associés,,2
+secteur_activite,01,Traitement des semences,,1
+secteur_activite,09,Activités de soutien à l'extraction d'hydrocarbures,,1
+secteur_activite,10,Autre transformation et conservation de légumes,,3
+secteur_activite,10,Autres activités du travail des grains,,1
+secteur_activite,10,Fabrication d'aliments pour animaux de ferme,,1
+secteur_activite,10,Fabrication d'autres produits alimentaires n.c.a.,,3
+secteur_activite,10,Fabrication industrielle de pain et de pâtisserie fraîche,,2
+secteur_activite,10,Transformation et conservation de fruits,,1
+secteur_activite,10,Transformation et conservation de la viande de boucherie,,2
+secteur_activite,10,Transformation et conservation de la viande de volaille,,7
+secteur_activite,11,Fabrication de cidre et de vins de fruits,,1
+secteur_activite,11,Industrie des eaux de table,,1
+secteur_activite,13,Ennoblissement textile,,1
+secteur_activite,13,"Fabrication d'articles textiles, sauf habillement",,1
+secteur_activite,13,Fabrication d'autres textiles techniques et industriels,,1
+secteur_activite,14,Fabrication de vêtements de dessus,,1
+secteur_activite,15,"Fabrication d'articles de voyage, de maroquinerie et de sellerie",,1
+secteur_activite,16,Fabrication d'emballages en bois,,1
+secteur_activite,16,Fabrication de charpentes et d'autres menuiseries,,3
+secteur_activite,20,Fabrication d'autres produits chimiques n.c.a.,,3
+secteur_activite,20,Fabrication d'autres produits chimiques organiques de base,,4
+secteur_activite,20,Fabrication de gaz industriels,,1
+secteur_activite,20,Fabrication de matières plastiques de base,,1
+secteur_activite,21,Fabrication de produits pharmaceutiques de base,,3
+secteur_activite,21,Fabrication de préparations pharmaceutiques,,1
+secteur_activite,22,Fabrication d'autres articles en caoutchouc,,1
+secteur_activite,22,Fabrication de pièces techniques à base de matières plastiques,,1
+secteur_activite,22,Fabrication de produits de consommation courante en matières plastiques,,2
+secteur_activite,23,Fabrication d'éléments en béton pour la construction,,1
+secteur_activite,23,Fabrication de carreaux en céramique,,1
+secteur_activite,24,"Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier",,1
+secteur_activite,24,Fonderie de fonte,,1
+secteur_activite,24,Métallurgie de l'aluminium,,3
+secteur_activite,24,Métallurgie du cuivre,,1
+secteur_activite,25,Fabrication d'armes et de munitions,,7
+secteur_activite,25,Fabrication d'autres articles métalliques,,1
+secteur_activite,25,Fabrication de portes et fenêtres en métal,,1
+secteur_activite,25,Fabrication de structures métalliques et de parties de structures,,2
+secteur_activite,25,Mécanique industrielle,,12
+secteur_activite,26,Fabrication d'instrumentation scientifique et technique,,2
+secteur_activite,26,"Fabrication d'équipements d'irradiation médicale, d'équipements électromédicaux et électrothérapeutiques",,1
+secteur_activite,26,Fabrication d'équipements de communication,,3
+secteur_activite,26,Fabrication de cartes électroniques assemblées,,1
+secteur_activite,26,Fabrication de produits électroniques grand public,,5
+secteur_activite,27,Fabrication d'appareils électroménagers,,1
+secteur_activite,27,Fabrication d'autres matériels électriques,,1
+secteur_activite,27,"Fabrication de moteurs, génératrices et transformateurs électriques",,3
+secteur_activite,28,Fabrication d'autres articles de robinetterie,,4
+secteur_activite,28,Fabrication d'autres machines d'usage général,,4
+secteur_activite,28,"Fabrication d'équipements d'emballage, de conditionnement et de pesage",,2
+secteur_activite,28,Fabrication de machines agricoles et forestières,,1
+secteur_activite,28,Fabrication de machines d'imprimerie,,1
+secteur_activite,28,Fabrication de machines-outils pour le travail des métaux,,1
+secteur_activite,28,Fabrication de matériel de levage et de manutention,,2
+secteur_activite,28,"Fabrication de moteurs et turbines, à l'exception des moteurs d'avions et de véhicules",,1
+secteur_activite,29,Construction de véhicules automobiles,,8
+secteur_activite,30,Construction aéronautique et spatiale,,10
+secteur_activite,30,Construction de navires et de structures flottantes,,1
+secteur_activite,30,Fabrication de bicyclettes et de véhicules pour invalides,,1
+secteur_activite,32,Autres activités manufacturières n.c.a.,,45
+secteur_activite,32,Fabrication de matériel médico-chirurgical et dentaire,,3
+secteur_activite,33,Conception d'ensemble et assemblage sur site industriel d'équipements de contrôle des processus industriels,,2
+secteur_activite,33,"Installation de structures métalliques, chaudronnées et de tuyauterie",,1
+secteur_activite,33,Réparation d'autres équipements,,2
+secteur_activite,33,Réparation et maintenance d'aéronefs et d'engins spatiaux,,1
+secteur_activite,33,Réparation et maintenance navale,,1
+secteur_activite,35,Distribution d'électricité,,2
+secteur_activite,35,Production de combustibles gazeux,,2
+secteur_activite,35,Production et distribution de vapeur et d'air conditionné,,8
+secteur_activite,35,Transport d'électricité,,1
+secteur_activite,36,"Captage, traitement et distribution d'eau",,4
+secteur_activite,41,Promotion immobilière d'autres bâtiments,,6
+secteur_activite,41,Promotion immobilière de logements,,4
+secteur_activite,42,Construction d'autres ouvrages de génie civil n.c.a.,,20
+secteur_activite,42,Construction de routes et autoroutes,,1
+secteur_activite,42,Construction de réseaux électriques et de télécommunications,,1
+secteur_activite,43,Travaux d'installation d'équipements thermiques et de climatisation,,1
+secteur_activite,43,Travaux d'installation électrique dans tous locaux,,3
+secteur_activite,43,Travaux d'isolation,,1
+secteur_activite,43,Travaux de maçonnerie générale et gros œuvre de bâtiment,,1
+secteur_activite,43,Travaux de menuiserie métallique et serrurerie,,1
+secteur_activite,45,Commerce de détail d'équipements automobiles,,3
+secteur_activite,45,Commerce de voitures et de véhicules automobiles légers,,2
+secteur_activite,45,Entretien et réparation de véhicules automobiles légers,,1
+secteur_activite,46,"Autres intermédiaires du commerce en denrées, boissons et tabac",,1
+secteur_activite,46,Autres intermédiaires du commerce en produits divers,,2
+secteur_activite,46,Centrales d'achat alimentaires,,2
+secteur_activite,46,Commerce de gros (commerce interentreprises) alimentaire spécialisé divers,,2
+secteur_activite,46,Commerce de gros (commerce interentreprises) d'autres machines et équipements de bureau,,8
+secteur_activite,46,Commerce de gros (commerce interentreprises) d'autres produits intermédiaires,,1
+secteur_activite,46,"Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",,10
+secteur_activite,46,Commerce de gros (commerce interentreprises) de bois et de matériaux de construction,,5
+secteur_activite,46,Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le commerce et les services,,3
+secteur_activite,46,Commerce de gros (commerce interentreprises) de fournitures et équipements industriels divers,,1
+secteur_activite,46,Commerce de gros (commerce interentreprises) de quincaillerie,,3
+secteur_activite,46,Commerce de gros (commerce interentreprises) non spécialisé,,1
+secteur_activite,47,Autres commerces de détail alimentaires en magasin spécialisé,,2
+secteur_activite,47,Autres commerces de détail spécialisés divers,,3
+secteur_activite,47,Commerce de détail d'habillement en magasin spécialisé,,5
+secteur_activite,47,"Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé",,6
+secteur_activite,47,Commerce de détail de matériels de télécommunication en magasin spécialisé,,1
+secteur_activite,47,Commerce de détail de meubles,,3
+secteur_activite,47,"Commerce de détail de textiles, d'habillement et de chaussures sur éventaires et marchés",,1
+secteur_activite,47,Vente à distance sur catalogue spécialisé,,1
+secteur_activite,49,Autres transports routiers de voyageurs,,1
+secteur_activite,49,Transport ferroviaire interurbain de voyageurs,,1
+secteur_activite,49,Transports de voyageurs par taxis,,1
+secteur_activite,49,Transports routiers de fret de proximité,,1
+secteur_activite,49,Transports routiers de fret interurbains,,8
+secteur_activite,49,Transports urbains et suburbains de voyageurs,,1
+secteur_activite,49,Téléphériques et remontées mécaniques,,1
+secteur_activite,52,Affrètement et organisation des transports,,4
+secteur_activite,52,"Messagerie, fret express",,4
+secteur_activite,52,Services auxiliaires des transports terrestres,,3
+secteur_activite,53,Autres activités de poste et de courrier,,1
+secteur_activite,55,Hôtels et hébergement similaire,,1
+secteur_activite,56,Restauration collective sous contrat,,4
+secteur_activite,58,Édition de journaux,,1
+secteur_activite,58,Édition de livres,,1
+secteur_activite,58,Édition de logiciels applicatifs,,18
+secteur_activite,58,Édition de logiciels outils de développement et de langages,,13
+secteur_activite,58,Édition de logiciels système et de réseau,,4
+secteur_activite,61,Autres activités de télécommunication,,1
+secteur_activite,61,Télécommunications filaires,,11
+secteur_activite,61,Télécommunications sans fil,,1
+secteur_activite,62,Autres activités informatiques,,249
+secteur_activite,62,Conseil en systèmes et logiciels informatiques,,241
+secteur_activite,62,Gestion d'installations informatiques,,21
+secteur_activite,62,Programmation informatique,,33
+secteur_activite,62,Tierce maintenance de systèmes et d'applications informatiques,,10
+secteur_activite,63,Autres services d'information n.c.a.,,1
+secteur_activite,63,Portails Internet,,1
+secteur_activite,63,"Traitement de données, hébergement et activités connexes",,14
+secteur_activite,64,Activités de banque centrale,,15
+secteur_activite,64,Activités des sociétés holding,,22
+secteur_activite,64,"Autres activités des services financiers, hors assurance et caisses de retraite, n.c.a.",,1
+secteur_activite,64,Autres intermédiations monétaires,,1
+secteur_activite,65,Assurance vie,,3
+secteur_activite,65,Autres assurances,,17
+secteur_activite,65,Réassurance,,1
+secteur_activite,66,Activités des agents et courtiers d'assurances,,3
+secteur_activite,66,Évaluation des risques et dommages,,1
+secteur_activite,68,Location de logements,,6
+secteur_activite,68,Location de terrains et d'autres biens immobiliers,,4
+secteur_activite,69,Activités comptables,,15
+secteur_activite,69,Activités juridiques,,1
+secteur_activite,70,Activités des sièges sociaux,,22
+secteur_activite,70,Conseil en relations publiques et communication,,1
+secteur_activite,70,Conseil pour les affaires et autres conseils de gestion,,257
+secteur_activite,71,Activité des géomètres,,2
+secteur_activite,71,"Ingénierie, études techniques",,50
+secteur_activite,72,Recherche-développement en autres sciences physiques et naturelles,,7
+secteur_activite,72,Recherche-développement en biotechnologie,,3
+secteur_activite,72,Recherche-développement en sciences humaines et sociales,,1
+secteur_activite,73,Régie publicitaire de médias,,2
+secteur_activite,73,Études de marché et sondages,,1
+secteur_activite,74,"Activités spécialisées, scientifiques et techniques diverses",,19
+secteur_activite,77,Location de courte durée de voitures et de véhicules automobiles légers,,1
+secteur_activite,77,Location de longue durée de voitures et de véhicules automobiles légers,,2
+secteur_activite,77,"Location et location-bail d'autres machines, équipements et biens matériels n.c.a.",,2
+secteur_activite,77,Location et location-bail de machines et équipements pour la construction,,1
+secteur_activite,77,"Location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright",,1
+secteur_activite,78,Activités des agences de placement de main-d'œuvre,,47
+secteur_activite,78,Activités des agences de travail temporaire,,744
+secteur_activite,78,Autre mise à disposition de ressources humaines,,5
+secteur_activite,79,Activités des agences de voyage,,1
+secteur_activite,79,Activités des voyagistes,,2
+secteur_activite,79,Autres services de réservation et activités connexes,,1
+secteur_activite,80,Activités de sécurité privée,,3
+secteur_activite,80,Activités liées aux systèmes de sécurité,,2
+secteur_activite,81,Autres activités de nettoyage des bâtiments et nettoyage industriel,,1
+secteur_activite,82,Activités des agences de recouvrement de factures et des sociétés d'information financière sur la clientèle,,1
+secteur_activite,82,Autres activités de soutien aux entreprises n.c.a.,,21
+secteur_activite,82,"Organisation de foires, salons professionnels et congrès",,1
+secteur_activite,82,Services administratifs combinés de bureau,,3
+secteur_activite,84,Activités d'ordre public et de sécurité,,2
+secteur_activite,84,Activités générales de sécurité sociale,,7
+secteur_activite,84,"Administration publique (tutelle) de la santé, de la formation, de la culture et des services sociaux, autre que sécurité sociale",,4
+secteur_activite,84,Administration publique (tutelle) des activités économiques,,5
+secteur_activite,84,Administration publique générale,,36
+secteur_activite,84,Défense,,10
+secteur_activite,84,Gestion des retraites complémentaires,,1
+secteur_activite,84,Services du feu et de secours,,3
+secteur_activite,85,Autres enseignements,,3
+secteur_activite,85,Enseignement secondaire général,,1
+secteur_activite,85,Enseignement supérieur,,8
+secteur_activite,85,Formation continue d'adultes,,4
+secteur_activite,86,Activités de santé humaine non classées ailleurs,,1
+secteur_activite,86,Activités hospitalières,,13
+secteur_activite,87,Hébergement médicalisé pour enfants handicapés,,1
+secteur_activite,87,Hébergement social pour adultes et familles en difficultés et autre hébergement social,,1
+secteur_activite,87,Hébergement social pour handicapés mentaux et malades mentaux,,1
+secteur_activite,88,Accueil ou accompagnement sans hébergement d'adultes handicapés ou de personnes âgées,,12
+secteur_activite,88,Action sociale sans hébergement n.c.a.,,3
+secteur_activite,88,Aide à domicile,,3
+secteur_activite,88,Autre accueil ou accompagnement sans hébergement d'enfants et d'adolescents,,1
+secteur_activite,90,Activités de soutien au spectacle vivant,,1
+secteur_activite,93,Autres activités récréatives et de loisirs,,3
+secteur_activite,94,Activités des organisations professionnelles,,1
+secteur_activite,94,Activités des syndicats de salariés,,1
+secteur_activite,94,Autres organisations fonctionnant par adhésion volontaire,,2
+secteur_activite,95,Réparation d'appareils électroménagers et d'équipements pour la maison et le jardin,,1
+secteur_activite,95,Réparation d'ordinateurs et d'équipements périphériques,,7
+deplacement,1,Jamais,,125
+deplacement,2,Ponctuels,,85
+deplacement,2,Ponctuels Zone départementale,,2
+deplacement,2,Ponctuels Zone internationale,,2
+deplacement,2,Ponctuels Zone nationale,,5
+deplacement,2,Ponctuels Zone régionale,,4
+deplacement,3,Fréquents,,36
+deplacement,3,Fréquents Zone départementale,,1
+deplacement,3,Fréquents Zone nationale,,2
+deplacement,3,Fréquents Zone régionale,,3
+deplacement,4,Quotidiens,,17
+deplacement,4,Quotidiens Zone départementale,,2
+duree_travail,,00H/semaine,,3040
+duree_travail,,"00H/semaine
+Travail en journée",,733
+duree_travail,,28 H,Temps partiel,1
+duree_travail,,35H/semaine,Temps plein,16
+duree_travail,,"35H/semaine
+Horaires annuels",Temps plein,1
+duree_travail,,"35H/semaine
+Travail de nuit",Temps plein,1
+duree_travail,,"35H/semaine
+Travail en journée",Temps plein,529
+duree_travail,,"35H/semaine
+Travail en journée...",Temps plein,19
+duree_travail,,"35H/semaine
+Travail le samedi",Temps plein,1
+duree_travail,,"35H/semaine
+Travail les week-ends et jours fériés...",Temps plein,2
+duree_travail,,"35H/semaine
+Travail par roulement",Temps plein,2
+duree_travail,,"35H/semaine
+Travail posté (2x8, 3x8, 5x8, etc.)",Temps plein,1
+duree_travail,,"35H/semaine
+Travail selon un rythme irrégulier et des pics d'activité",Temps plein,1
+duree_travail,,"35H10/semaine
+Travail en journée",Temps plein,1
+duree_travail,,"35H39/semaine
+Travail en journée...",Temps plein,1
+duree_travail,,"35H50/semaine
+Travail en journée",Temps plein,1
+duree_travail,,36H/semaine,Temps plein,1
+duree_travail,,"36H/semaine
+Travail en journée",Temps plein,5
+duree_travail,,"36H30/semaine
+Travail en journée",Temps plein,3
+duree_travail,,"36H30/semaine
+Travail en journée...",Temps plein,1
+duree_travail,,"36H50/semaine
+Travail en journée",Temps plein,3
+duree_travail,,37H/semaine,Temps plein,1
+duree_travail,,"37H/semaine
+Travail en journée",Temps plein,49
+duree_travail,,"37H/semaine
+Travail en journée...",Temps plein,1
+duree_travail,,"37H/semaine
+Travail posté (2x8, 3x8, 5x8, etc.)",Temps plein,1
+duree_travail,,"37H15/semaine
+Travail en journée",Temps plein,1
+duree_travail,,"37H20/semaine
+Travail en journée",Temps plein,1
+duree_travail,,"37H30/semaine
+Travail en journée",Temps plein,6
+duree_travail,,"37H40/semaine
+Travail en journée",Temps plein,1
+duree_travail,,"37H44/semaine
+Travail en journée",Temps plein,2
+duree_travail,,"37H50/semaine
+Travail en journée",Temps plein,1
+duree_travail,,38H/semaine,Temps plein,1
+duree_travail,,"38H/semaine
+Travail en journée",Temps plein,12
+duree_travail,,"38H11/semaine
+Travail en journée",Temps plein,1
+duree_travail,,"38H3/semaine
+Travail en journée",Temps plein,1
+duree_travail,,"38H30/semaine
+Travail en journée",Temps plein,10
+duree_travail,,"38H30/semaine
+Travail en journée...",Temps plein,1
+duree_travail,,39 H,Temps plein,1
+duree_travail,,39H/semaine,Temps plein,3
+duree_travail,,"39H/semaine
+Horaires annuels",Temps plein,1
+duree_travail,,"39H/semaine
+Travail en journée",Temps plein,106
+duree_travail,,"39H/semaine
+Travail en journée...",Temps plein,2
+duree_travail,,"39H/semaine
+Travail posté (2x8, 3x8, 5x8, etc.)",Temps plein,1
+duree_travail,,"40H/semaine
+Travail en journée",Temps plein,11
+duree_travail,,"42H/semaine
+Travail en journée",Temps plein,1
+duree_travail,,"42H/semaine
+Travail en journée...",Temps plein,1
+duree_travail,,Temps partiel - 12H/semaine,Temps partiel,1
+duree_travail,,Temps partiel - 14H/semaine,Temps partiel,1
+duree_travail,,"Temps partiel - 21H/semaine
+Travail en journée",Temps partiel,1
+duree_travail,,"Temps partiel - 2H/semaine
+Travail en journée",Temps partiel,1
+duree_travail,,"Temps partiel - 30H/semaine
+Travail en journée",Temps partiel,1
+type_contrat,CDD,CDD - 1 Mois,,8
+type_contrat,CDD,CDD - 10 Mois,,5
+type_contrat,CDD,CDD - 11 Mois,,3
+type_contrat,CDD,CDD - 12 Mois,,76
+type_contrat,CDD,CDD - 13 Mois,,1
+type_contrat,CDD,CDD - 18 Mois,,7
+type_contrat,CDD,CDD - 2 Mois,,5
+type_contrat,CDD,CDD - 24 Mois,,12
+type_contrat,CDD,CDD - 3 Jour(s),,1
+type_contrat,CDD,CDD - 3 Mois,,11
+type_contrat,CDD,CDD - 36 Mois,,251
+type_contrat,CDD,CDD - 4 Mois,,4
+type_contrat,CDD,CDD - 46 Jour(s),,1
+type_contrat,CDD,CDD - 5 Mois,,2
+type_contrat,CDD,CDD - 6 Mois,,56
+type_contrat,CDD,CDD - 7 Mois,,2
+type_contrat,CDD,CDD - 8 Mois,,3
+type_contrat,CDD,CDD - 9 Mois,,3
+type_contrat,CDD,Contrat à durée déterminée - 24 Mois,,1
+type_contrat,CDD,Contrat à durée déterminée - 6 Mois,,1
+type_contrat,CDI,CDI,,3571
+type_contrat,CDI,Contrat à durée indéterminée,,21
+type_contrat,DIN,CDI Intérimaire,,3
+type_contrat,FRA,Franchise,,244
+type_contrat,LIB,Profession libérale,,194
+type_contrat,MIS,Intérim - 1 Mois,,29
+type_contrat,MIS,Intérim - 10 Jour(s),,2
+type_contrat,MIS,Intérim - 10 Mois,,3
+type_contrat,MIS,Intérim - 12 Mois,,137
+type_contrat,MIS,Intérim - 14 Mois,,1
+type_contrat,MIS,Intérim - 15 Jour(s),,2
+type_contrat,MIS,Intérim - 18 Mois,,89
+type_contrat,MIS,Intérim - 19 Jour(s),,3
+type_contrat,MIS,Intérim - 2 Mois,,14
+type_contrat,MIS,Intérim - 20 Jour(s),,1
+type_contrat,MIS,Intérim - 26 Jour(s),,1
+type_contrat,MIS,Intérim - 29 Jour(s),,1
+type_contrat,MIS,Intérim - 3 Mois,,72
+type_contrat,MIS,Intérim - 30 Jour(s),,3
+type_contrat,MIS,Intérim - 36 Mois,,1
+type_contrat,MIS,Intérim - 4 Mois,,8
+type_contrat,MIS,Intérim - 5 Jour(s),,1
+type_contrat,MIS,Intérim - 5 Mois,,9
+type_contrat,MIS,Intérim - 6 Mois,,131
+type_contrat,MIS,Intérim - 62 Mois,,1
+type_contrat,MIS,Intérim - 7 Jour(s),,3
+type_contrat,MIS,Intérim - 7 Mois,,2
+type_contrat,MIS,Intérim - 8 Jour(s),,1
+type_contrat,MIS,Intérim - 8 Mois,,32
+type_contrat,MIS,Intérim - 9 Mois,,7
+type_contrat,MIS,Intérim - 91 Jour(s),,2
+type_contrat,MIS,Intérim - 99 Jour(s),,2
+nature_contrat,,CDI de chantier ou d'opération,,3
+nature_contrat,,Cont. professionnalisation,,5
+nature_contrat,,Contrat apprentissage,,39
+nature_contrat,,Contrat travail,,4559
+nature_contrat,,Emploi non salarié,,438

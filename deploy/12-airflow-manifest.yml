@@ -1,0 +1,268 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: pv-postgres-airflow
+spec:
+  capacity:
+    storage: 5Gi
+  accessModes:
+    - ReadWriteOnce
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: manual
+  hostPath:
+    path: /mnt/postgres/airflow
+    type: DirectoryOrCreate
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: pvc-postgres-airflow
+  namespace: namespace-jobforgeek
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 5Gi
+  storageClassName: manual
+  volumeName: pv-postgres-airflow
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: statefulset-postgres-airflow
+  namespace: namespace-jobforgeek
+spec:
+  serviceName: service-postgres-airflow
+  replicas: 1
+  selector:
+    matchLabels:
+      app: label-postgres-airflow
+  template:
+    metadata:
+      labels:
+        app: label-postgres-airflow
+    spec:
+      containers:
+      - name: postgres-airflow
+        image: tux212/postgres-airflow-jobforgeek:1.0.0
+        imagePullPolicy: Always
+        env:
+
+        - name: POSTGRES_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: secrets-postgres-airflow
+              key: POSTGRES_PASSWORD
+
+        - name: AIRFLOWUSER
+          valueFrom:
+            secretKeyRef:
+              name: secrets-postgres-airflow
+              key: AIRFLOWUSER
+
+        - name: AIRFLOWUSER_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: secrets-postgres-airflow
+              key: AIRFLOWUSER_PASSWORD
+        ports:
+        - containerPort: 5432
+        volumeMounts:
+        - name: volume-postgres-airflow
+          mountPath: /var/lib/postgresql/data
+        livenessProbe:
+          exec:
+            command: ["pg_isready", "-U", "postgres"]
+          initialDelaySeconds: 30
+          periodSeconds: 10
+        readinessProbe:
+          exec:
+            command: ["pg_isready", "-U", "postgres"]
+          initialDelaySeconds: 5
+          periodSeconds: 10
+        resources:
+          requests:
+            memory: "512Mi"
+            cpu: "500m"
+          limits:
+            memory: "1Gi"
+            cpu: "1"
+      volumes:
+      - name: volume-postgres-airflow
+        persistentVolumeClaim:
+          claimName: pvc-postgres-airflow
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-postgres-airflow
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: label-postgres-airflow
+  ports:
+  - port: 5432
+    targetPort: 5432
+  type: ClusterIP
+
+---
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: pv-airflow
+spec:
+  capacity:
+    storage: 5Gi
+  accessModes:
+    - ReadWriteOnce
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: manual
+  hostPath:
+    path: /mnt/airflow
+    type: DirectoryOrCreate
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: pvc-airflow
+  namespace: namespace-jobforgeek
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 5Gi
+  storageClassName: manual
+  volumeName: pv-airflow
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: statefulset-airflow
+  namespace: namespace-jobforgeek
+spec:
+  serviceName: service-airflow
+  replicas: 1
+  selector:
+    matchLabels:
+      app: label-airflow
+  template:
+    metadata:
+      labels:
+        app: label-airflow
+    spec:
+      containers:
+      - name: airflow
+        image: tux212/airflow-jobforgeek:2.11.0
+        imagePullPolicy: Always
+        env:
+          - name: AIRFLOW__DATABASE__SQL_ALCHEMY_CONN
+            valueFrom:
+              secretKeyRef:
+                name: secrets-postgres-airflow
+                key: AIRFLOW__DATABASE__SQL_ALCHEMY_CONN
+                                          
+          - name: AIRFLOW__CORE__FERNET_KEY
+            valueFrom:
+              secretKeyRef:
+                name: secrets-postgres-airflow
+                key: FERNET_KEY
+
+          - name: AIRFLOW_UI_USER
+            valueFrom:
+              secretKeyRef:
+                name: secrets-airflow
+                key: AIRFLOW_UI_USER
+
+          - name: AIRFLOW_UI_PASSWORD
+            valueFrom:
+              secretKeyRef:
+                name: secrets-airflow
+                key: AIRFLOW_UI_PASSWORD
+
+          - name: MINIO_UI_USER
+            valueFrom:
+              secretKeyRef:
+                name: secrets-minio
+                key: MINIO_ROOT_USER
+
+          - name: MINIO_UI_PASSWORD
+            valueFrom:
+              secretKeyRef:
+                name: secrets-minio
+                key: MINIO_ROOT_PASSWORD
+
+          - name: AIRFLOW__CORE__DAGS_FOLDER # rep des dags interne
+            value: "/opt/airflow/dags"
+
+          - name: AIRFLOW__CORE__PLUGINS_FOLDER # rep des plugins interne
+            value: "/opt/airflow/plugins"
+
+          - name: AIRFLOW__CORE__LOGS_FOLDER # rep des logs interne
+            value: "/opt/airflow/logs"
+
+          - name: AIRFLOW__CORE__EXECUTOR # exécuter plusieurs tâches en parallèle.
+            value: "LocalExecutor"
+
+          - name: AIRFLOW__WEBSERVER__WEB_SERVER_PORT # port du webserver interne
+            value: "8080"
+
+          - name: AIRFLOW__CORE__TEST_CONNECTION # activation du bouton de test de connexion
+            value: "Enabled"
+
+        ports:
+          - containerPort: 8080
+        volumeMounts:
+          - name: volume-airflow
+            mountPath: /opt/airflow
+        readinessProbe:
+          exec:
+            command: ["airflow", "db", "check"]
+          initialDelaySeconds: 60
+          timeoutSeconds: 60
+          periodSeconds: 30
+        livenessProbe:
+          exec:
+            command: ["airflow", "db", "check"]
+          initialDelaySeconds: 120
+          timeoutSeconds: 60
+          periodSeconds: 30
+        resources:
+          requests:
+            memory: "2Gi"
+            cpu: "500m"
+          limits:
+            memory: "4Gi"
+            cpu: "1"
+      volumes:
+        - name: volume-airflow
+          persistentVolumeClaim:
+            claimName: pvc-airflow
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-airflow
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: label-airflow
+  ports:
+    - port: 8080
+      targetPort: 8080
+  clusterIP: None   # Headless service pour StatefulSet
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-airflow-console
+  namespace: namespace-jobforgeek
+spec:
+  selector:
+    app: label-airflow
+  type: NodePort
+  ports:
+    - port: 8080
+      targetPort: 8080
+      nodePort: 30080   # accessible via <IP_du_node>:30080

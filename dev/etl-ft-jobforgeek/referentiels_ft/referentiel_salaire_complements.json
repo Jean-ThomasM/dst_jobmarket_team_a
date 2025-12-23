@@ -1,0 +1,77 @@
+[
+  {
+    "code": "0",
+    "libelle": "Autre",
+    "nb_offres": 122
+  },
+  {
+    "code": "1",
+    "libelle": "Primes",
+    "nb_offres": 20025
+  },
+  {
+    "code": "10",
+    "libelle": "Intéressement / participation",
+    "nb_offres": 5586
+  },
+  {
+    "code": "11",
+    "libelle": "Commissions",
+    "nb_offres": 1369
+  },
+  {
+    "code": "12",
+    "libelle": "Plan d'épargne retraite d'entreprise",
+    "nb_offres": 792
+  },
+  {
+    "code": "13",
+    "libelle": "Plan d'actionnariat salarié",
+    "nb_offres": 150
+  },
+  {
+    "code": "14",
+    "libelle": "Indemnité transports",
+    "nb_offres": 5645
+  },
+  {
+    "code": "2",
+    "libelle": "Véhicule",
+    "nb_offres": 3830
+  },
+  {
+    "code": "3",
+    "libelle": "Téléphone mobile",
+    "nb_offres": 3479
+  },
+  {
+    "code": "4",
+    "libelle": "Ordinateur portable",
+    "nb_offres": 2694
+  },
+  {
+    "code": "5",
+    "libelle": "Hébergement",
+    "nb_offres": 800
+  },
+  {
+    "code": "6",
+    "libelle": "Titres restaurant / Prime de panier",
+    "nb_offres": 11880
+  },
+  {
+    "code": "7",
+    "libelle": "Complémentaire santé",
+    "nb_offres": 15513
+  },
+  {
+    "code": "8",
+    "libelle": "Restauration",
+    "nb_offres": 4385
+  },
+  {
+    "code": "9",
+    "libelle": "CSE",
+    "nb_offres": 9822
+  }
+]
